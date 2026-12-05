@@ -55,4 +55,11 @@
       ]
     }
   };
+  Object.keys(g.LLB.timelines).forEach((id) => {
+    (g.LLB.timelines[id].beats || []).forEach((beat) => {
+      if (!g.LLB.sem3Learn) return;
+      const html = g.LLB.sem3Learn(id, beat);
+      if (html) beat.learnMore = html;
+    });
+  });
 })(window);

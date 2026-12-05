@@ -3,6 +3,12 @@
   g.LLB = g.LLB || {};
   /* Newest first. paper: K-3001…K-3005 or "site". topicId must match a real card id (empty for site-only). */
   g.LLB.logbook = [
+    { date: "2026-12-05", type: "updated", paper: "K-3001", topicId: "m-shahbano", title: "Maintenance overlay — Shah Bano to the new Code", note: "Each year on this rail now has a picture and a plain Learn more: 1939 court divorce, 1985 Shah Bano, 1986 Act, 2001 Danial Latifi, and the BNSS label you must still verify. Deep link: #/k3001/m-shahbano." },
+    { date: "2026-12-05", type: "updated", paper: "K-3001", topicId: "m-divorce", title: "Triple talaq — from form to prohibition", note: "Picture stories for ahsan / hasan / biddat, Shamim Ara 2002, Shayara Bano 2017, and the 2019 Act. Deep link: #/k3001/m-divorce." },
+    { date: "2026-12-05", type: "updated", paper: "K-3005", topicId: "e-history", title: "From colonial grades to the Advocates Act", note: "1879, 1926, 1953, and 1961 each open with a picture and a say-it-back line. Deep link: #/k3005/e-history." },
+    { date: "2026-12-05", type: "updated", paper: "K-3005", topicId: "e-strike", title: "No-strike crystallisation", note: "Harish Uppal 2003 is drawn as a court that keeps sitting. Deep link: #/k3005/e-strike." },
+    { date: "2026-12-05", type: "updated", paper: "K-3003", topicId: "a-tribunals", title: "CAT and the return of Article 226", note: "323A, CAT, Sampath Kumar, and L. Chandra Kumar as a path: tribunal first, High Court stays. Deep link: #/k3003/a-tribunals." },
+    { date: "2026-12-05", type: "updated", paper: "K-3002", topicId: "p-sea", title: "From baselines to belts", note: "1951 straight baselines, 1969 shelf, 1982 belts of 12, 24, and 200. Deep link: #/k3002/p-sea." },
     {
       date: "2026-09-17",
       type: "added",
