@@ -193,6 +193,240 @@
       <p><strong>What this pushed back against.</strong> Calling a boycott a professional right, or a form of freedom of association that can switch the court off.</p>
       <p class="tl-exam-line"><strong>One line for the exam.</strong> Harish Uppal, 2003 — no right to strike or boycott; the court must proceed; a one-day dignity exception is rare and consulted.</p>`
     ),
+    "a-intro|night-watchman|Laissez-faire State": card(
+      "Laissez-faire State", "night-watchman", "A thin State, a thin law",
+      `<div class="tl-cols">${step("1", shield, "Police, tax, army", "The night-watchman picture.")}${step("2", paper, "Little discretion", "Few licences, few welfare files.")}</div>`,
+      "Start with a thin State. Police, tax, army. There is little for administrative law to control, because there is little administration. Say it back: night-watchman State, little administrative law.",
+      `<p><strong>Break it down.</strong> Administrative law grows when the State does more than keep order. If the picture is only police and tax, the later toolkit — rules, tribunals, Lokpal — has not yet been needed.</p><p><strong>What this pushed back against.</strong> Treating administrative law as if it had always been a large subject.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Night-watchman State — a thin government needed little administrative law.</p>`
+    ),
+    "a-intro|20th c.|Welfare / planning State": card(
+      "Welfare / planning State", "20th c.", "The State now writes, decides, and licenses",
+      `<div class="tl-cols">${step("1", paper, "Rules", "The executive fills the details.")}${step("2", court, "Tribunals", "Service and tax files leave the ordinary court.")}${step("3", baton, "Discretion", "Licences, transfers, blacklists.")}</div>`,
+      "The twentieth-century State plans, rations, and licenses. Departments write rules, decide cases, and use wide discretion. Administrative law is the price of that growth. Say it back: welfare State, then administrative law.",
+      `<p><strong>Break it down.</strong> Three pressures: the House has no time, so it delegates; courts drown, so tribunals appear; discretion explodes, so it must be caged. India’s extra layer is a written Constitution with fundamental rights.</p><p><strong>What this pushed back against.</strong> A Dicey hope that discretion would simply disappear.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Welfare State — delegated legislation, tribunals, and discretion are why administrative law grew.</p>`
+    ),
+    "a-intro|Dicey|A.V. Dicey": card(
+      "A.V. Dicey", "Dicey", "One law, ordinary courts",
+      `<div class="tl-cols">${step("1", court, "Ordinary courts", "Official and citizen, same judge.")}${step("2", closed, "No French court caste", "Dicey feared droit administratif.")}</div>`,
+      "Dicey feared a French-style privileged official and a separate administrative court. India answered with Article 14 and ordinary superior-court writs, not a Conseil d’État. Say it back: Dicey, ordinary courts, not a second court caste.",
+      `<p><strong>Break it down.</strong> France built droit administratif. Dicey thought that threatened the Rule of Law. Modern comparison is kinder to France. The Indian landing is still writs in the Supreme Court and High Courts, later plus CAT and Lokpal, still under 226 and 32.</p><p><strong>What this pushed back against.</strong> Copying a separate administrative-court caste as if India had done so.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Dicey feared a privileged official. India kept ordinary superior courts and writs.</p>`
+    ),
+    "a-intro|1950+|Indian Constitution": card(
+      "Indian Constitution", "1950+", "Control through rights and writs",
+      `<div class="tl-cols">${step("1", paper, "Arts. 14, 21", "Equality and fair procedure.")}${step("2", court, "Arts. 32, 226", "The writ sockets.")}</div>`,
+      "From 1950, Indian administrative law is constitutional law in working clothes. Articles 14, 21, 32 and 226 are the sockets. Later: CAT under 323A, and Lokpal. Say it back: 1950, rights and writs.",
+      `<p><strong>Break it down.</strong> There is no single code titled Administrative Law. Control runs through the Constitution, statutes, rules, and judge-made doctrines such as natural justice.</p><p><strong>What this pushed back against.</strong> Looking for one Administrative Procedure Act that India does not have.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Indian administrative law reviews public power through Arts. 14, 21, 32 and 226.</p>`
+    ),
+    "a-rol|1885|A.V. Dicey": card(
+      "A.V. Dicey", "1885", "Three limbs, then the Indian cut",
+      `<div class="tl-cols">${step("1", paper, "Supremacy", "No punishment except for a breach proved in court.")}${step("2", court, "Equality", "Official and citizen, ordinary courts.")}${step("3", closed, "Limb 3", "Does not travel to a written Constitution.")}</div>`,
+      "Dicey, 1885. Three meanings: supremacy of law, equality before ordinary courts, and a constitution that is the result of ordinary law. Limb 3 does not fit India. Say it back: Dicey, three limbs, limb 3 stays in England.",
+      `<p><strong>Break it down.</strong> Limb 1 distrusted discretion. Modern law keeps discretion and cages it. Limb 2 is Article 14. Limb 3 fails because India has a written Constitution and basic-structure review.</p><p><strong>What this pushed back against.</strong> Photocopying Dicey into an Indian 20-marker.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Dicey — supremacy, equality, constitution-from-courts. Limb 3 does not travel.</p>`
+    ),
+    "a-rol|1973|Kesavananda Bharati": card(
+      "Kesavananda Bharati", "1973", "Even an amendment has a ceiling",
+      `<div class="tl-cols">${step("1", paper, "Art. 368", "Parliament may amend.")}${step("2", shield, "Basic structure", "It may not destroy the Constitution’s identity.")}</div>`,
+      "1973. Kesavananda Bharati. A 13-judge bench: Parliament may amend, and may not destroy the basic structure. Limited government is part of that idea. Say it back: Kesavananda, 1973, basic structure.",
+      `<p><strong>Break it down.</strong> Rule of Law here is more than a slogan. Judicial review and limited amending power sit together. This is not a delegated-legislation holding. It is the ceiling above abdication arguments.</p><p><strong>What this pushed back against.</strong> An unlimited amending power.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Kesavananda, 1973 — basic structure. Limited government is part of the Rule of Law.</p>`
+    ),
+    "a-rol|1974|E.P. Royappa": card(
+      "E.P. Royappa", "1974", "Arbitrariness is inequality",
+      `<div class="tl-cols">${step("1", person('bad'), "Transfer fight", "Royappa challenged his move from Chief Secretary.")}${step("2", shield, "Art. 14", "Equality is antithetic to arbitrariness.")}</div>`,
+      "1974. E.P. Royappa. He lost the transfer petition on the facts. The sentence that survived is Bhagwati J.’s: equality is antithetic to arbitrariness. Say it back: Royappa, arbitrariness equals inequality. Do not say he won.",
+      `<p><strong>Break it down.</strong> The Court dismissed the petition. Mala fides were not proved. Administrative law still cites the case because Article 14 now reaches arbitrary State action, not only classification.</p><p><strong>What this pushed back against.</strong> A thin equality that asked only whether two classes were treated alike.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Royappa — petition dismissed on facts; arbitrariness is the antithesis of equality.</p>`
+    ),
+    "a-rol|1975|Indira Gandhi v. Raj Narain": card(
+      "Indira Gandhi v. Raj Narain", "1975", "A tailor-made clause is not a court",
+      `<div class="tl-cols">${step("1", court, "Allahabad", "The High Court had set aside the election.")}${step("2", crossPaper, "Art. 329A(4)", "The 39th Amendment tried to validate that one election.")}</div>`,
+      "1975. Indira Nehru Gandhi v. Raj Narain. Article 329A(4) tried to validate one election and to treat the High Court judgment as void. The Court struck that clause. Rule of Law is a basic feature. Say it back: 1975, 329A(4), the legislature cannot sit as a court.",
+      `<p><strong>Break it down.</strong> A constituent amendment still has to apply a legal norm. Clause (4) applied none. Keep the election-appeal result separate: the Court then heard the appeal under the ordinary election law.</p><p><strong>What this pushed back against.</strong> Winning a pending case by rewriting the Constitution for that one case.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Indira Gandhi v. Raj Narain, 1975 — Art. 329A(4) fell. Rule of Law is a basic feature.</p>`
+    ),
+    "a-rol|1976|ADM Jabalpur": card(
+      "ADM Jabalpur", "1976", "The cautionary tale",
+      `<div class="tl-cols">${step("1", closed, "Emergency", "Article 21 enforcement was suspended.")}${step("2", person('bad'), "Habeas shut", "The majority refused the writ. Khanna dissented.")}</div>`,
+      "1976. ADM Jabalpur. Emergency. The majority shut habeas corpus. Justice Khanna dissented. Later law refuses this as the meaning of liberty. Say it back: Jabalpur, 1976, do not praise it.",
+      `<p><strong>Break it down.</strong> This is a negative illustration. The 44th Amendment and later privacy / liberty cases reject the majority. A Rule of Law answer that treats Jabalpur as living doctrine fails.</p><p><strong>What this pushed back against.</strong> The idea that liberty exists only while the executive is pleased to leave Article 21 open.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> ADM Jabalpur, 1976 — cautionary tale. Later law refuses that burial of habeas corpus.</p>`
+    ),
+    "a-rol|1978|Maneka Gandhi": card(
+      "Maneka Gandhi", "1978", "Fair, just, reasonable",
+      `<div class="tl-cols">${step("1", paper, "Passport impounded", "No hearing, and at first no reasons.")}${step("2", shield, "Arts. 14, 19, 21", "Read together. Procedure must be fair.")}</div>`,
+      "1978. Maneka Gandhi. Passport impounded without a hearing. Article 21 procedure must be fair, just, and reasonable. Articles 14, 19 and 21 are read together. Say it back: Maneka, 1978, Rule of Law in administrative clothes.",
+      `<p><strong>Break it down.</strong> This is the operational Rule of Law for administrative action. Natural justice sits inside Article 21. A 20-marker that never leaves 1885 Dicey fails.</p><p><strong>What this pushed back against.</strong> Gopalan’s watertight compartments, and a procedure that is only a form.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Maneka Gandhi, 1978 — fair, just, reasonable procedure. Arts. 14, 19 and 21 together.</p>`
+    ),
+    "a-sop|Montesquieu|Montesquieu": card(
+      "Montesquieu", "Montesquieu", "Power must check power",
+      `<div class="tl-cols">${step("1", paper, "Three functions", "Legislative, executive, judicial.")}${step("2", shield, "Not a US wall", "India uses checks, not air-gaps.")}</div>`,
+      "Montesquieu’s picture: three functions, so that power checks power. The US is the hard-wall cousin. England is fusion. India is functional separation with checks. Say it back: Montesquieu, then India — checks, not a wall.",
+      `<p><strong>Break it down.</strong> In India the executive sits in the legislature, writes rules, and issues ordinances. Tribunals adjudicate. Those overlaps are admitted. They are why controls exist.</p><p><strong>What this pushed back against.</strong> A student answer that says India copied a US wall.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Montesquieu — three functions. India: functional separation with checks, not a Chinese wall.</p>`
+    ),
+    "a-sop|1951|In re Delhi Laws Act": card(
+      "In re Delhi Laws Act", "1951", "Delegation yes, abdication no",
+      `<div class="tl-cols">${step("1", paper, "Policy stays", "The House keeps the essential function.")}${step("2", chain, "Details may go", "Ancillary power may be delegated.")}</div>`,
+      "1951. Delhi Laws. Separation of powers does not make all delegated legislation void. Delegation of ancillary power is allowed. Abdication of the essential legislative function is not. Say it back: Delhi Laws, 1951, the SOP bridge.",
+      `<p><strong>Break it down.</strong> This is the case that stops the false sentence “SOP means no rules.” The later DL card is the full treatment. Here, use it as the SOP landing.</p><p><strong>What this pushed back against.</strong> Both a ban on all delegation, and a blank cheque to the executive.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Delhi Laws, 1951 — SOP does not void all DL. Abdication is the stop.</p>`
+    ),
+    "a-sop|1955|Ram Jawaya Kapur": card(
+      "Ram Jawaya Kapur", "1955", "Residual executive power, still under the Constitution",
+      `<div class="tl-cols">${step("1", paper, "Textbooks", "Punjab published them without a specific Act.")}${step("2", shield, "Still under law", "Residual power is not a power to break a right.")}</div>`,
+      "1955. Ram Jawaya Kapur. Private publishers challenged Punjab’s textbook business. The Court said that in a parliamentary system executive power is residual. It still sits under the Constitution, and a law is needed when a right requires it. Say it back: Ram Jawaya, 1955, residual, not unlimited.",
+      `<p><strong>Break it down.</strong> SOP in India is not a rigid wall. The executive may act without a prior statute in some administration. It may not infringe a right or a statute.</p><p><strong>What this pushed back against.</strong> “No executive act without a section,” and the opposite error, “the executive may do anything.”</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Ram Jawaya Kapur, 1955 — residual executive power, still under the Constitution.</p>`
+    ),
+    "a-sop|1997|L. Chandra Kumar": card(
+      "L. Chandra Kumar", "1997", "Tribunal first, court review stays",
+      `<div class="tl-flow">${step("1", shield, "Tribunal", "Specialised first instance.")}${step("2", court, "High Court", "226 and 227 stay.")}${step("3", paper, "Art. 32", "Not ousted either.")}</div>`,
+      "1997. L. Chandra Kumar. A tribunal law cannot oust Articles 226, 227 and 32. That is modern separation of powers: specialised queue yes, last word on the Constitution, no. Say it back: Chandra Kumar, review stays.",
+      `<p><strong>Break it down.</strong> Use this on the SOP card as the modern check. The CAT card carries the full chronology with Sampath Kumar.</p><p><strong>What this pushed back against.</strong> A statute that tried to make the tribunal the last court.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Chandra Kumar, 1997 — tribunal first, High Court review stays.</p>`
+    ),
+    "a-nj|1852|Dimes": card(
+      "Dimes", "1852", "A shareholding is enough",
+      `<div class="tl-cols">${step("1", person('bad'), "Lord Cottenham", "He held shares in the canal company.")}${step("2", crossPaper, "Decrees set aside", "Pecuniary interest disqualifies.")}</div>`,
+      "1852. Dimes v. Grand Junction Canal. The Lord Chancellor held shares in the company whose case he heard. The House of Lords set his decrees aside. Nobody had to prove actual bias. Say it back: Dimes, 1852, pecuniary bias.",
+      `<p><strong>Break it down.</strong> Nemo judex: no one a judge in his own cause. Pecuniary bias is the strictest box. A small money interest is enough. Pair with Kraipak for the Indian selection-board picture.</p><p><strong>What this pushed back against.</strong> “He was not actually influenced, so the order stands.”</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Dimes, 1852 — pecuniary interest disqualifies, even without proof of actual bias.</p>`
+    ),
+    "a-nj|1964|Ridge v. Baldwin": card(
+      "Ridge v. Baldwin", "1964", "Dismissed unheard",
+      `<div class="tl-cols">${step("1", person('bad'), "Chief Constable", "Ridge was dismissed without a hearing.")}${step("2", court, "House of Lords", "Natural justice revived.")}</div>`,
+      "1964. Ridge v. Baldwin. A Chief Constable was dismissed without being heard on the dismissal. The House of Lords revived audi alteram partem. Say it back: Ridge, 1964, hear before dismissal.",
+      `<p><strong>Break it down.</strong> Comparative support for Indian natural justice. Notice of the case, and a real chance to answer. Pair with Kraipak and Maneka. It is not an Indian section.</p><p><strong>What this pushed back against.</strong> Treating dismissal from office as a purely domestic matter with no hearing.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Ridge v. Baldwin, 1964 — dismissal without a hearing breached natural justice.</p>`
+    ),
+    "a-nj|1969|A.K. Kraipak": card(
+      "A.K. Kraipak", "1969", "The wall fell",
+      `<div class="tl-cols">${step("1", person('bad'), "Candidate on the board", "Naqishbund sat on the selection board.")}${step("2", shield, "NJ for administration", "Rights were affected. The selection fell.")}</div>`,
+      "1969. A.K. Kraipak. A selection-board member was himself in the zone of interest. The Court refused the old wall: natural justice is not only for quasi-judicial acts. Say it back: Kraipak, 1969, NJ for administrative action with civil consequences.",
+      `<p><strong>Break it down.</strong> If time is short, this is the one-case landing on the NJ card. Bias on a selection board is a certiorari flavour. The petitioners won.</p><p><strong>What this pushed back against.</strong> “This was only administrative, so no hearing and no bias rule.”</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Kraipak, 1969 — natural justice applies to administrative action affecting rights.</p>`
+    ),
+    "a-nj|1978|Maneka Gandhi": card(
+      "Maneka Gandhi", "1978", "Fair procedure is constitutional",
+      `<div class="tl-cols">${step("1", paper, "Passport", "Impounded in the public interest.")}${step("2", shield, "Art. 21", "Fair, just, reasonable. A later hearing is a poor substitute.")}</div>`,
+      "1978. Maneka Gandhi. Even a passport impoundment needs fair procedure. Natural justice now sits inside Article 21. Say it back: Maneka, hearing before civil consequences.",
+      `<p><strong>Break it down.</strong> Post-decisional hearing is exceptional. Use it only where a prior hearing would defeat the object, and even then the later hearing must be prompt and real.</p><p><strong>What this pushed back against.</strong> “Public interest” as a reason to skip the hearing.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Maneka, 1978 — fair procedure under Art. 21. NJ is constitutional.</p>`
+    ),
+    "a-nj|1981|Swadeshi Cotton": card(
+      "Swadeshi Cotton", "1981", "Hear first, if you can",
+      `<div class="tl-cols">${step("1", closed, "Takeover", "Mills taken over under IDRA s. 18AA, unheard.")}${step("2", door, "Prior hearing", "The rule, where practicable. A later hearing must still be real.")}</div>`,
+      "1981. Swadeshi Cotton Mills. Management taken over without a prior hearing. The majority: section 18AA does not universally exclude audi alteram partem. A later cancellation remedy is a poor substitute. Say it back: Swadeshi Cotton, 1981, prior hearing is the rule.",
+      `<p><strong>Break it down.</strong> The mills won on the hearing point. The order was not immediately quashed, because the Government undertook a full fresh hearing. Emergency can postpone a hearing. It does not erase the duty.</p><p><strong>What this pushed back against.</strong> “The statute is urgent, so nobody need be heard.”</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Swadeshi Cotton, 1981 — prior hearing is the rule; a later hearing is the exception, and must be real.</p>`
+    ),
+    "a-writs|1950|Constitution": card(
+      "Constitution", "1950", "Two sockets",
+      `<div class="tl-cols">${step("1", court, "Art. 32", "Supreme Court. Fundamental rights. Itself an FR.")}${step("2", door, "Art. 226", "High Court. FRs and any other purpose.")}</div>`,
+      "1950. Articles 32 and 226. Writs become constitutional remedies. 32 is narrower in subject and higher in court. 226 is wider. Article 136 is special leave, not a sixth writ. Say it back: 32 = SC + FR. 226 = HC + FR + any other purpose.",
+      `<p><strong>Break it down.</strong> English prerogative writs were constitutionalised. 226 is discretionary. Delay and alternative remedy are self-restraint, not an ouster. Chandra Kumar: 226 cannot be ousted.</p><p><strong>What this pushed back against.</strong> Treating writs as only English leftovers, or treating 32 and 226 as identical.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Art. 32 — SC and fundamental rights. Art. 226 — HC, FRs and any other purpose.</p>`
+    ),
+    "a-writs|1955|Hari Vishnu Kamath": card(
+      "Hari Vishnu Kamath", "1955", "Certiorari quashes",
+      `<div class="tl-cols">${step("1", paper, "Wrong ballots", "Assembly papers counted in a Lok Sabha poll.")}${step("2", court, "Certiorari", "Error apparent. Election set aside.")}</div>`,
+      "1955. Hari Vishnu Kamath. Wrongly marked ballot papers had been counted. The Supreme Court used certiorari: jurisdiction, natural justice, error of law apparent on the face. Supervisory, not an appeal on facts. Kamath won. Say it back: Kamath, certiorari, after the order.",
+      `<p><strong>Break it down.</strong> Prohibition stops a live proceeding. Certiorari quashes a finished order. Same target, different timing. Often both are prayed in the alternative.</p><p><strong>What this pushed back against.</strong> Using certiorari as a full appeal on facts.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Hari Vishnu Kamath, 1955 — certiorari for jurisdiction, NJ, or error apparent. Not an appeal.</p>`
+    ),
+    "a-writs|1965|University of Mysore": card(
+      "University of Mysore", "1965", "By what authority?",
+      `<div class="tl-cols">${step("1", person('good'), "Reader appointed", "Gowda held a Durham Master’s degree.")}${step("2", court, "Quo warranto", "Public office + usurper. On these facts the appointment stood.")}</div>`,
+      "1965. University of Mysore v. C.D. Govinda Rao. Quo warranto asks by what authority a person holds a public office. The High Court had quashed a Reader’s appointment. The Supreme Court restored it: the degree could be treated as equivalent, and academic experts get deference. Say it back: Mysore, quo warranto, public office.",
+      `<p><strong>Break it down.</strong> The office must be public and substantive. The holder must lack legal authority. A private company post is not this writ. Relator need not show a personal injury in the strict sense.</p><p><strong>What this pushed back against.</strong> Using quo warranto as a second interview for a university post.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> University of Mysore — quo warranto needs a public office and a usurper. On these facts the Reader stayed.</p>`
+    ),
+    "a-writs|1969|Kraipak / Praga Tools": card(
+      "Kraipak / Praga Tools", "1969", "Match the writ to the wrong",
+      `<div class="tl-cols">${step("1", shield, "Kraipak", "A natural-justice breach is a certiorari flavour.")}${step("2", closed, "Praga Tools", "No mandamus without a public duty.")}</div>`,
+      "1969. Two limits. Kraipak: bias in administrative selection is a certiorari ground. Praga Tools: mandamus failed against a company with no public duty. The company won that appeal. Say it back: match the writ to the wrong.",
+      `<p><strong>Break it down.</strong> Mandamus commands a public duty. Certiorari quashes for jurisdiction, NJ, or error apparent. Do not ask mandamus to unwind a private employment settlement.</p><p><strong>What this pushed back against.</strong> Treating every writ as interchangeable.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> 1969 — Kraipak for NJ / certiorari. Praga Tools — mandamus needs a public duty.</p>`
+    ),
+    "a-writs|1976|ADM Jabalpur": card(
+      "ADM Jabalpur", "1976", "Habeas is not a favour",
+      `<div class="tl-cols">${step("1", closed, "Emergency", "Majority shut habeas corpus.")}${step("2", shield, "Later law", "That burial of habeas is refused.")}</div>`,
+      "1976. ADM Jabalpur. The cautionary tale on the habeas card. Kanu Sanyal, 1973, is the procedure point: Article 32 habeas may be heard without producing the detenu. Say it back: Jabalpur warns; habeas tests detention.",
+      `<p><strong>Break it down.</strong> Habeas corpus tests legality of detention. It is urgent. Preventive-detention statutes try to narrow it. Do not praise Jabalpur.</p><p><strong>What this pushed back against.</strong> Treating habeas as switched off whenever the executive says so.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> ADM Jabalpur — negative illustration on habeas. Later law refuses that result.</p>`
+    ),
+    "a-pil|1979|Hussainara Khatoon": card(
+      "Hussainara Khatoon", "1979", "The under-trial can be seen",
+      `<div class="tl-cols">${step("1", person('bad'), "Years in jail", "Awaiting trial, often for petty offences.")}${step("2", shield, "Art. 21", "Speedy trial. Release on personal bond.")}</div>`,
+      "1979. Hussainara Khatoon. Under-trial prisoners in Bihar. Speedy trial is implicit in Article 21. The Court directed release on personal bond. Say it back: Hussainara, speedy trial, early PIL.",
+      `<p><strong>Break it down.</strong> Classical standing cannot see the under-trial. The petition was habeas / Article 32. Pair with Maneka: procedure must be fair.</p><p><strong>What this pushed back against.</strong> A justice system that kept people in jail for years before trial.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Hussainara Khatoon, 1979 — speedy trial is part of Art. 21. Early PIL.</p>`
+    ),
+    "a-pil|1981|S.P. Gupta": card(
+      "S.P. Gupta", "1981", "Standing for a public injury",
+      `<div class="tl-cols">${step("1", door, "Locus loosened", "A member of the public may move for a public wrong.")}${step("2", paper, "Standing slice only", "Gupta is also a judges case. Keep that slice off this card.")}</div>`,
+      "1981. S.P. Gupta. For a public injury, standing opened. Use only the standing slice on this card. Say it back: Gupta, liberal locus.",
+      `<p><strong>Break it down.</strong> Later cases tightened this. Chaufal is the filter. Liberal standing is not “anyone can file anything.”</p><p><strong>What this pushed back against.</strong> A rule that only the personally injured right-holder may sue, even when victims cannot sue.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> S.P. Gupta, 1981 — liberal standing for public injury. Use the standing slice only.</p>`
+    ),
+    "a-pil|1984|Bandhua Mukti Morcha": card(
+      "Bandhua Mukti Morcha", "1984", "A letter can be a petition",
+      `<div class="tl-cols">${step("1", paper, "Letter", "Faridabad quarries. Bonded labour.")}${step("2", court, "Art. 32", "Letter treated as a writ. Commission appointed.")}</div>`,
+      "1984. Bandhua Mukti Morcha. A letter about bonded labourers was treated as a writ petition. Articles 21 and 23. The petitioners won. Say it back: Bandhua, epistolary jurisdiction.",
+      `<p><strong>Break it down.</strong> Epistolary means a letter treated as a petition. The Court appointed a commission. Forced labour raises a presumption of bonded labour, rebuttable by the employer or the State.</p><p><strong>What this pushed back against.</strong> “No formal petition, no case,” when the victims cannot file one.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Bandhua Mukti Morcha — letter treated as a petition. Bonded labour. Arts. 21 and 23.</p>`
+    ),
+    "a-pil|1985|Olga Tellis": card(
+      "Olga Tellis", "1985", "Livelihood, and no right to encroach",
+      `<div class="tl-cols">${step("1", person('good'), "Pavement dwellers", "Livelihood sits inside Art. 21.")}${step("2", closed, "No pavement right", "Procedure still matters. Mixed result.")}</div>`,
+      "1985. Olga Tellis. Pavement dwellers. Article 21 includes livelihood. There is no fundamental right to encroach on a pavement. The municipal power was read as enabling, and eviction was deferred. Say it back: Olga Tellis, livelihood, procedure, mixed result.",
+      `<p><strong>Break it down.</strong> Do not recite this as a right to occupy the pavement. Do recite it as livelihood plus fair procedure before deprivation.</p><p><strong>What this pushed back against.</strong> Eviction as if livelihood were invisible, and the opposite error that encroachment is a fundamental right.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Olga Tellis, 1985 — livelihood is Art. 21 neighbourhood. No right to encroach. Procedure still matters.</p>`
+    ),
+    "a-pil|1997|Vishaka": card(
+      "Vishaka", "1997", "Guidelines in a statutory vacuum",
+      `<div class="tl-cols">${step("1", person('bad'), "No workplace statute", "Harassment had no Indian code.")}${step("2", paper, "Guidelines", "Arts. 14, 15, 19, 21, and CEDAW as an aid.")}</div>`,
+      "1997. Vishaka. No statute then laid down a workplace sexual-harassment code. The Court filled the gap with guidelines until Parliament legislated. Say it back: Vishaka, guidelines in a vacuum.",
+      `<p><strong>Break it down.</strong> PIL can fill a gap. It does not turn a convention into a statute by itself. The later POSH Act 2013 is the statute. The petitioners succeeded.</p><p><strong>What this pushed back against.</strong> “No Act, so no remedy.”</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Vishaka, 1997 — guidelines in a statutory vacuum. PIL plus Arts. 14, 15, 19, 21.</p>`
+    ),
+    "a-pil|1998|Vineet Narain": card(
+      "Vineet Narain", "1998", "The case stays alive",
+      `<div class="tl-cols">${step("1", paper, "Jain diaries", "Payments recorded. Investigation stalled.")}${step("2", court, "Continuing mandamus", "Monitor until chargesheet. CBI / CVC directions.")}</div>`,
+      "Judgment 18 December 1997, reported (1998) 1 SCC 226. Vineet Narain. Hawala and the Jain diaries. Agencies had not investigated. The Court kept the case alive and monitored until a chargesheet. Say it back: Vineet Narain, continuing mandamus.",
+      `<p><strong>Break it down.</strong> A one-time mandamus would have been futile. Monitoring ended when the ordinary criminal process took over. This is a writ-court case, not a Lokpal inquiry.</p><p><strong>What this pushed back against.</strong> An investigation that never starts because the names are powerful.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Vineet Narain — continuing mandamus. The Court monitored CBI until chargesheet.</p>`
+    ),
+    "a-pil|2010|Balwant Singh Chaufal": card(
+      "Balwant Singh Chaufal", "2010", "Filter the camouflage",
+      `<div class="tl-cols">${step("1", shield, "Bona fides", "Public injury, not a private grudge.")}${step("2", crossPaper, "Costs", "A camouflaged PIL can be dismissed with costs.")}</div>`,
+      "2010. State of Uttaranchal v. Balwant Singh Chaufal. The Court laid down a filter: bona fides, material facts, and costs for abuse. Quote any numbered guideline only from the judgment. Say it back: Chaufal, 2010, misuse filter.",
+      `<p><strong>Break it down.</strong> The second half of every PIL answer is mandatory. The court is not a second government. PIL is not a service-promotion quarrel or a corporate war.</p><p><strong>What this pushed back against.</strong> Gupta’s open door used as a costume for a private fight.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Chaufal, 2010 — bona fides, material facts, costs. Liberal standing is not a licence.</p>`
+    ),
+    "a-lokpal|1809|Sweden": card(
+      "Sweden", "1809", "The ancestor",
+      `<div class="tl-cols">${step("1", person('good'), "Ombudsman", "A parliamentary officer watches the administration.")}${step("2", paper, "Not a court", "Inquiry and report, not a jail sentence.")}</div>`,
+      "1809. Sweden. The modern ombudsman: a high officer who watches the administration. Lokpal and Lokayukta are the Indian cousins. Say it back: Sweden, 1809, ombudsman idea.",
+      `<p><strong>Break it down.</strong> An ombudsman receives complaints, inquires, and recommends or triggers prosecution. It is a non-writ control of the executive. It is not a High Court and not a criminal court.</p><p><strong>What this pushed back against.</strong> Leaving every grievance to a lawsuit the citizen will never file.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Sweden, 1809 — ombudsman. Ancestor of Lokpal and Lokayukta.</p>`
+    ),
+    "a-lokpal|1966|First ARC": card(
+      "First ARC", "1966", "India names the office",
+      `<div class="tl-cols">${step("1", paper, "Lokpal", "Centre.")}${step("2", paper, "Lokayukta", "States.")}</div>`,
+      "1966. The First Administrative Reforms Commission recommended a Lokpal at the Centre and Lokayuktas in the States. This is the Indian policy birth. Say it back: 1966 ARC, Lokpal plus Lokayukta.",
+      `<p><strong>Break it down.</strong> Recite 1966 before 2013. The office then waited decades for a Central statute. States moved first.</p><p><strong>What this pushed back against.</strong> Treating Lokpal as if it began in 2011 or 2013 with no Indian history.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> First ARC, 1966 — recommended Lokpal and Lokayuktas.</p>`
+    ),
+    "a-lokpal|1968+|Parliament": card(
+      "Parliament", "1968+", "Bills that lapsed",
+      `<div class="tl-cols">${step("1", paper, "1968 Bill", "A Central Lokpal Bill is introduced.")}${step("2", crossPaper, "Lapse", "Later Bills die with the Lok Sabha.")}</div>`,
+      "From 1968, Parliament saw Lokpal Bills. They lapsed with the House. Recite “from 1968, several Bills failed,” not a guessed list of every year. Say it back: 1968 onwards, Bills lapse.",
+      `<p><strong>Break it down.</strong> A Bill that dies with the Lok Sabha does not create an office. That is why States, including UP in 1975, had Lokayuktas while the Centre still had none.</p><p><strong>What this pushed back against.</strong> Inventing a year for every failed Bill.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> From 1968, Central Lokpal Bills lapsed. The office stayed a Bill for decades.</p>`
+    ),
+    "a-lokpal|1971|Maharashtra": card(
+      "Maharashtra", "1971", "A State moves first",
+      `<div class="tl-cols">${step("1", door, "First State Lokayukta", "Maharashtra, 1971.")}${step("2", closed, "Not UP law", "Contrast only. CCS wants the 1975 UP Act.")}</div>`,
+      "1971. Maharashtra sets up the first State Lokayukta. Use it as contrast. Do not recite Maharashtra as if it were Uttar Pradesh law. Say it back: 1971 Maharashtra, first State, not the CCS statute.",
+      `<p><strong>Break it down.</strong> States moved before the Centre. The Meerut paper wants UP. Name Maharashtra in one line, then go to 1975.</p><p><strong>What this pushed back against.</strong> Copying another State’s Act into a UP answer.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Maharashtra, 1971 — first State Lokayukta. Teaching contrast. UP law is 1975.</p>`
+    ),
+    "a-lokpal|1975|Uttar Pradesh": card(
+      "Uttar Pradesh", "1975", "The Meerut statute",
+      `<div class="tl-cols">${step("1", paper, "U.P. Act 42 of 1975", "Lokayukta and Up-Lokayuktas.")}${step("2", shield, "s. 2(g)", "Minister means other than the Chief Minister.")}${step("3", court, "s. 12", "Report and recommendation, not a jail sentence.")}</div>`,
+      "1975. Uttar Pradesh Lokayukta and Up-Lokayuktas Act. Presidential assent 7 September 1975. The Chief Minister is outside the section 2(g) definition of minister. After inquiry, the Lokayukta reports to the competent authority. Say it back: UP 1975, CM outside, recommendation not decree.",
+      `<p><strong>Break it down.</strong> CCS is a Meerut paper. Name this Act. Do not copy the Central Act and write that the UP CM is covered. If the competent authority’s action is unsatisfactory, a special report may go to the Governor and be laid before the Legislature.</p><p><strong>What this pushed back against.</strong> Reciting another State’s Lokayukta, or treating the UP Lokayukta as a criminal court.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> UP Lokayukta Act, 1975 — State ombudsman. CM outside s. 2(g). s. 12 is a recommendation.</p>`
+    ),
+    "a-lokpal|2011|Public agitation": card(
+      "Public agitation", "2011", "The stalled law returns to the street",
+      `<div class="tl-cols">${step("1", person('good'), "Jan Lokpal", "Public agitation, 2011.")}${step("2", paper, "History", "Describe it as history, not as a campaign speech.")}</div>`,
+      "2011. The India Against Corruption / Jan Lokpal agitation put the stalled Central law back on the street. In an exam, this is history. It is not a campaign speech. Say it back: 2011, agitation, then the 2013 Act.",
+      `<p><strong>Break it down.</strong> The Bills had lapsed for decades. The agitation is why the 2013 Act is politically intelligible. The legal office still dates from the statute, not from the street.</p><p><strong>What this pushed back against.</strong> Skipping 1966 and 1975 and starting the story in 2011.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> 2011 — public agitation. History. The statute is 2013, in force January 2014.</p>`
+    ),
+    "a-lokpal|2013|Parliament": card(
+      "Parliament", "2013", "The Central office finally has a statute",
+      `<div class="tl-cols">${step("1", paper, "Assent 1 Jan 2014", "In force 16 Jan 2014. Act 1 of 2014.")}${step("2", shield, "s. 3 and s. 4", "Chairperson + up to 8 Members. Selection committee.")}${step("3", court, "s. 14", "PM covered, with safeguards.")}</div>`,
+      "The Lokpal and Lokayuktas Act, 2013, received assent on 1 January 2014 and came into force on 16 January 2014. Chairperson and not more than eight Members. Half the Members judicial. Half from SC, ST, OBC, minorities, women. The Prime Minister is covered, with safeguards. Section 63: States to set up a Lokayukta within one year. Say it back: 2013 Act, January 2014, PM with safeguards.",
+      `<p><strong>Break it down.</strong> Selection committee: Prime Minister, Speaker, Leader of Opposition, CJI or a nominated SC judge, one eminent jurist. Inquiry Wing and Prosecution Wing. Section 25: superintendence of CBI in referred cases. Lokpal does not jail. The Special Court decides guilt. Common Cause (2017) 7 SCC 158: a truncated Selection Committee could still recommend.</p><p><strong>What this pushed back against.</strong> “PM is outside Lokpal,” and “Lokpal is the CBI with a new name.”</p><p class="tl-exam-line"><strong>One line for the exam.</strong> Lokpal Act — assent 1 Jan 2014, in force 16 Jan 2014. PM covered with s. 14 safeguards. Not a court.</p>`
+    ),
+    "a-lokpal|2019|First Lokpal": card(
+      "First Lokpal", "2019", "A chair, at last",
+      `<div class="tl-cols">${step("1", person('good'), "Justice Pinaki Chandra Ghose", "Appointed 19 March 2019. Charge 23 March 2019.")}${step("2", clock, "2014 to 2019", "A statute without a sitting office was not yet a control.")}</div>`,
+      "March 2019. Justice Pinaki Chandra Ghose is appointed India’s first Lokpal. He assumed charge on 23 March 2019. The gap from January 2014 to March 2019 is the critique: a statute without a sitting office is not yet a control. Say it back: first Lokpal, March 2019.",
+      `<p><strong>Break it down.</strong> Recite the rail: 1809, 1966, 1968 Bills, 1971 Maharashtra, 1975 UP, 2011, January 2014, March 2019. Then the 2013 skeleton. Then UP 1975. Then writ vs Lokpal vs CAT vs CBI.</p><p><strong>What this pushed back against.</strong> Treating the 2014 commencement as if the chair had been filled that day.</p><p class="tl-exam-line"><strong>One line for the exam.</strong> First Lokpal — Justice Pinaki Chandra Ghose, March 2019. The empty chair is the critique.</p>`
+    ),
     "a-tribunals|1976|42nd Amendment": card(
       "42nd Amendment", "1976", "Two sockets in the Constitution",
       `<div class="tl-cols">${step("1", paper, "Article 323A", "A socket for service tribunals.")}${step("2", paper, "Article 323B", "Sockets for other tribunals. The text also tried to keep ordinary courts out.")}</div>`,

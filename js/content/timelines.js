@@ -37,6 +37,80 @@
         { year: "2003", name: "Supreme Court", work: "Ex-Capt. Harish Uppal", doctrine: "No right to strike or boycott — not even token. Courts must proceed. ≤1 day rare dignity exception after CJ/DJ consult.", shift: "Strike is not a professional tool; costs + s. 35 sit behind non-attendance." }
       ]
     },
+    "a-intro": {
+      title: "Why administrative law grew — years to recite",
+      beats: [
+        { year: "night-watchman", name: "Laissez-faire State", work: "Police, tax, army", doctrine: "A thin State needed little administrative law.", shift: "The starting picture before welfare and planning." },
+        { year: "20th c.", name: "Welfare / planning State", work: "Rules, licences, tribunals", doctrine: "The executive began to legislate, adjudicate, and wield wide discretion.", shift: "Administrative law is the price of that expansion." },
+        { year: "Dicey", name: "A.V. Dicey", work: "Rule of Law / anti-droit administratif", doctrine: "Feared a French-style privileged official and a separate administrative court.", shift: "India answered with Art. 14 and ordinary-court writs, not a Conseil d’État." },
+        { year: "1950+", name: "Indian Constitution", work: "Arts. 14, 21, 32, 226", doctrine: "Administrative law here is constitutional law in working clothes.", shift: "Writs, then CAT (323A), then Lokpal — still under superior-court review." }
+      ]
+    },
+    "a-rol": {
+      title: "Rule of Law — Dicey to Maneka",
+      beats: [
+        { year: "1885", name: "A.V. Dicey", work: "Three limbs", doctrine: "Supremacy of law; equality before ordinary courts; constitution as the result of ordinary law.", shift: "Limb 3 does not transplant to a written Indian Constitution." },
+        { year: "1973", name: "Kesavananda Bharati", work: "(1973) 4 SCC 225", doctrine: "Limited amending power; Rule of Law / limited government as basic-structure flavour.", shift: "Even an amendment is not a blank cheque." },
+        { year: "1974", name: "E.P. Royappa", work: "(1974) 4 SCC 3", doctrine: "Arbitrariness is the antithesis of equality under Art. 14.", shift: "Equality is dynamic, not only classification." },
+        { year: "1975", name: "Indira Gandhi v. Raj Narain", work: "1975 Supp SCC 1", doctrine: "Rule of Law as a basic feature. Art. 329A(4) could not validate one election by a tailor-made clause.", shift: "The legislature cannot sit as a court on a pending election dispute." },
+        { year: "1976", name: "ADM Jabalpur", work: "(1976) 4 SCC 362", doctrine: "Emergency majority shut habeas corpus. Khanna dissented.", shift: "The cautionary tale. Later law refuses this as the meaning of liberty." },
+        { year: "1978", name: "Maneka Gandhi", work: "(1978) 1 SCC 248", doctrine: "Art. 21 procedure must be fair, just, reasonable. Arts. 14, 19, 21 read together.", shift: "Rule of Law operationalised for administrative action." }
+      ]
+    },
+    "a-sop": {
+      title: "Separation of powers — checks, not a wall",
+      beats: [
+        { year: "Montesquieu", name: "Montesquieu", work: "Three functions", doctrine: "Legislative, executive, judicial — power must check power.", shift: "The teaching picture. India does not copy a US hard wall." },
+        { year: "1951", name: "In re Delhi Laws Act", work: "AIR 1951 SC 332", doctrine: "Delegation of ancillary power, yes. Abdication of essential legislative function, no.", shift: "SOP does not make all delegated legislation void." },
+        { year: "1955", name: "Ram Jawaya Kapur", work: "AIR 1955 SC 549", doctrine: "Parliamentary executive has residual power, still under the Constitution.", shift: "VERIFY the exact proposition you need." },
+        { year: "1997", name: "L. Chandra Kumar", work: "(1997) 3 SCC 261", doctrine: "Tribunal laws cannot oust Arts. 226/227 and 32.", shift: "Modern SOP: specialised first instance, court review stays." }
+      ]
+    },
+    "a-nj": {
+      title: "Natural justice — from Ridge to Kraipak",
+      beats: [
+        { year: "1852", name: "Dimes", work: "Grand Junction Canal", doctrine: "Pecuniary bias disqualifies, even a small money interest.", shift: "The strictest bias box." },
+        { year: "1964", name: "Ridge v. Baldwin", work: "[1964] AC 40", doctrine: "Dismissal from office without a hearing breached natural justice.", shift: "English revival of audi alteram partem." },
+        { year: "1969", name: "A.K. Kraipak", work: "(1969) 2 SCC 262", doctrine: "NJ applies to administrative action affecting rights. Selection-board bias vitiated the process.", shift: "The quasi-judicial / administrative wall fell." },
+        { year: "1978", name: "Maneka Gandhi", work: "(1978) 1 SCC 248", doctrine: "Fair procedure is constitutional. Post-decisional hearing is a poor substitute.", shift: "NJ sits inside Art. 21." },
+        { year: "1981", name: "Swadeshi Cotton", work: "(1981) 1 SCC 664", doctrine: "Prior hearing is the rule. A later hearing must still be real.", shift: "Emergency does not erase the duty to hear." }
+      ]
+    },
+    "a-writs": {
+      title: "Writs — sockets and the five",
+      beats: [
+        { year: "1950", name: "Constitution", work: "Arts. 32 and 226", doctrine: "32: SC + fundamental rights, itself an FR. 226: HC + FRs and any other purpose.", shift: "Writs become constitutional remedies, not only English prerogative." },
+        { year: "1955", name: "Hari Vishnu Kamath", work: "AIR 1955 SC 233", doctrine: "Certiorari: jurisdiction, error apparent, natural justice. Supervisory, not an appeal on facts.", shift: "Certiorari quashes after the order." },
+        { year: "1965", name: "University of Mysore", work: "AIR 1965 SC 491", doctrine: "Quo warranto: public office and a usurper. On these facts the Reader’s appointment stood.", shift: "By what authority do you hold this office?" },
+        { year: "1969", name: "Kraipak / Praga Tools", work: "Natural justice + mandamus limits", doctrine: "A natural-justice breach is a certiorari flavour. Mandamus needs a public duty.", shift: "Match the writ to the wrong." },
+        { year: "1976", name: "ADM Jabalpur", work: "(1976) 4 SCC 362", doctrine: "Emergency majority shut habeas corpus.", shift: "Cautionary tale. Later law refuses that burial of habeas." }
+      ]
+    },
+    "a-pil": {
+      title: "PIL — standing to misuse-filter",
+      beats: [
+        { year: "1979", name: "Hussainara Khatoon", work: "Under-trials / speedy trial", doctrine: "Art. 21 includes speedy trial. Early PIL picture for people who cannot sue.", shift: "Classical locus cannot see the under-trial." },
+        { year: "1981", name: "S.P. Gupta", work: "1981 Supp SCC 87", doctrine: "Liberal standing for public injury.", shift: "Use the standing slice only." },
+        { year: "1984", name: "Bandhua Mukti Morcha", work: "(1984) 3 SCC 161", doctrine: "Bonded labour. A letter treated as a petition. Arts. 21 and 23.", shift: "Epistolary jurisdiction." },
+        { year: "1985", name: "Olga Tellis", work: "(1985) 3 SCC 545", doctrine: "Pavement dwellers. Livelihood as Art. 21 neighbourhood.", shift: "Procedure still required before eviction." },
+        { year: "1997", name: "Vishaka", work: "(1997) 6 SCC 241", doctrine: "Guidelines in a statutory vacuum.", shift: "PIL can fill a gap until Parliament legislates." },
+        { year: "1998", name: "Vineet Narain", work: "(1998) 1 SCC 226", doctrine: "Continuing mandamus. Court monitored CBI investigation of the Jain diaries.", shift: "The case stays alive until the duty is done." },
+        { year: "2010", name: "Balwant Singh Chaufal", work: "(2010) 3 SCC 402", doctrine: "Bona fides, material facts, costs for camouflaged PILs.", shift: "The misuse filter. Quote guidelines only from the judgment." },
+      ]
+    },
+    "a-lokpal": {
+      title: "Lokpal — establishment rail",
+      beats: [
+        { year: "1809", name: "Sweden", work: "Ombudsman", doctrine: "A parliamentary officer who watches the administration.", shift: "The ancestor of Lokpal / Lokayukta." },
+        { year: "1966", name: "First ARC", work: "Lokpal + Lokayukta recommended", doctrine: "Indian policy birth: a Central Lokpal and State Lokayuktas.", shift: "From idea to official recommendation." },
+        { year: "1968+", name: "Parliament", work: "Lokpal Bills", doctrine: "A Central Bill in 1968; later Bills lapsed with the Lok Sabha.", shift: "The office stayed a Bill for decades." },
+        { year: "1971", name: "Maharashtra", work: "First State Lokayukta", doctrine: "States moved before the Centre.", shift: "Teaching contrast only. CCS wants UP law." },
+        { year: "1975", name: "Uttar Pradesh", work: "Lokayukta Act", doctrine: "U.P. Act 42 of 1975. CM is outside the s. 2(g) definition of minister. s. 12 report is a recommendation.", shift: "The State statute this Meerut paper wants." },
+        { year: "2011", name: "Public agitation", work: "Jan Lokpal movement", doctrine: "The stalled Central law returned to the street.", shift: "History, not a campaign speech." },
+        { year: "2013", name: "Parliament", work: "Lokpal and Lokayuktas Act", doctrine: "Assent 1 January 2014; in force 16 January 2014. Chairperson + up to 8 Members; s. 4 selection; PM with s. 14 safeguards; two wings; s. 63 State Lokayuktas.", shift: "The Central office finally has a statute." },
+        { year: "2019", name: "First Lokpal", work: "Justice Pinaki Chandra Ghose", doctrine: "Appointed 19 March 2019; assumed charge 23 March 2019.", shift: "A statute without a sitting office was not yet a control. That gap is the critique." },
+      ]
+    },
     "a-delegated": {
       title: "Delegation and the baton — years to recite",
       beats: [

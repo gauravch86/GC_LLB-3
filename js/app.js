@@ -298,6 +298,19 @@
         </article>`
       )
       .join("");
+    const hall = ((window.LLB && window.LLB.adminAnswers && window.LLB.adminAnswers[topic.id]) || [])
+      .map((a) => {
+        const diagram = a.diagram && window.LLBDiagrams ? window.LLBDiagrams.render(a.diagram) : "";
+        const points = (a.points || []).map((li) => `<li>${li}</li>`).join("");
+        return `<article class="hall-answer">
+          <div class="meta">${a.marks}-marker · ${a.time || ""}</div>
+          <h4>${a.q}</h4>
+          ${diagram}
+          <ul class="hall-points">${points}</ul>
+          ${a.close ? `<p class="hall-close"><strong>Close.</strong> ${a.close}</p>` : ""}
+        </article>`;
+      })
+      .join("");
     const yt = (topic.youtube || paper.youtube || [])
       .slice(0, 3)
       .map(
@@ -344,6 +357,13 @@
       <h2 class="section-title">CCS-style questions (public themes)</h2>
       <p class="note">Worded from public PYQ themes (blogs/indexes). Unique/Nitin and primary textbooks are not reproduced. Write your own English; confirm the year’s paper with college. Cites flagged VERIFY need a judgment PDF or India Code check before the hall.</p>
       ${pyqs}
+      ${
+        hall
+          ? `<h2 class="section-title">Hall answers · 10 and 20 marks</h2>
+      <p class="note">Sharp bullets you can write under time. Draw the small diagram in the margin, then fill the bullets. 10-marker ≈ 12–14 minutes. 20-marker ≈ 25–30 minutes.</p>
+      ${hall}`
+          : ""
+      }
       <h2 class="section-title">Seal checklist</h2>
       <ul class="check-list">${checks}</ul>
       <h2 class="section-title">Watch next</h2>
@@ -564,6 +584,9 @@
             return [n.about, n.issue, n.won, n.law, n.holding, n.needed].filter(Boolean).join(" ");
           }).join(" ") : "",
           (t.tags || []).join(" "),
+          window.LLB && window.LLB.adminAnswers && window.LLB.adminAnswers[t.id]
+            ? window.LLB.adminAnswers[t.id].map((a) => [a.q, (a.points || []).join(" "), a.close].join(" ")).join(" ")
+            : "",
           window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : ""
         ]
           .join(" ")
