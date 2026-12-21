@@ -37,6 +37,18 @@
         { year: "2003", name: "Supreme Court", work: "Ex-Capt. Harish Uppal", doctrine: "No right to strike or boycott — not even token. Courts must proceed. ≤1 day rare dignity exception after CJ/DJ consult.", shift: "Strike is not a professional tool; costs + s. 35 sit behind non-attendance." }
       ]
     },
+    "a-delegated": {
+      title: "Delegation and the baton — years to recite",
+      beats: [
+        { year: "1932", name: "Donoughmore Committee", work: "Ministers’ Powers (UK)", doctrine: "Named the growth of ministerial law-making. Did not kill it. Asked for publication, laying, and review.", shift: "The anxiety India inherits: DL is inevitable; uncontrolled DL is not." },
+        { year: "1951", name: "In re Delhi Laws Act", work: "AIR 1951 SC 332 · 7 judges", doctrine: "Delegation of ancillary power, yes. Abdication of the essential legislative function, no. Legislature keeps policy + a standard.", shift: "The Indian fountain. Every later case is a footnote to this split." },
+        { year: "1954", name: "Rajnarain Singh", work: "AIR 1954 SC 569", doctrine: "Executive may extend an Act to a new area (a trigger). It may not modify the Act’s essential features.", shift: "Conditional legislation / Henry VIII read tightly. Pair with Bagla the same year: wide words can still live if policy is on the page." },
+        { year: "1960", name: "Hamdard Dawakhana", work: "AIR 1960 SC 554", doctrine: "“Or any other disease” — no intelligible standard. Excessive delegation.", shift: "The failed-standard specimen. Contrast Bagla / Gwalior Rayon." },
+        { year: "1974", name: "Gwalior Rayon", work: "AIR 1974 SC 1660", doctrine: "Intelligible principle: if the court can read a policy/standard from the Act, the delegation lives.", shift: "The exam phrase for the constitutional limit." },
+        { year: "1986", name: "A.K. Roy", work: "AIR 1986 SC 2160", doctrine: "Written consent to prosecute under the food law had to come from the authorised mind. That officer could not pass the consent to a Food Inspector.", shift: "Sub-delegation: named / authorised person applies their own mind. Delegatus." },
+        { year: "1994", name: "Sahni Silk", work: "(1994) 5 SCC 346", doctrine: "ESI Act let the Corporation authorise the DG or an officer. DG then authorised Regional Directors. One hop too many.", shift: "The second sub-delegation name. Recite with A.K. Roy as the baton pair." }
+      ]
+    },
     "a-tribunals": {
       title: "CAT and the return of Art. 226",
       beats: [

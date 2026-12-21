@@ -265,10 +265,29 @@
     const prog = loadProgress();
     const sealed = !!prog[topic.id];
     const cases = (topic.cases || [])
-      .map(
-        (c) =>
-          `<div class="case"><div><strong>${c.name}</strong><div class="search-query">${c.citation || ""}</div></div><span>${c.point}</span></div>`
-      )
+      .map((c) => {
+        const note = (window.LLBCaseNotes && window.LLBCaseNotes[c.name]) || {};
+        const parties = c.sides || (window.LLBCaseParties && window.LLBCaseParties[c.name]) || "";
+        const about = note.about || c.claim || "";
+        const issue = note.issue || c.issue || "";
+        const won = note.won || c.won || "";
+        const law = note.law || c.law || "";
+        const holding = note.holding || "";
+        const needed = note.needed || c.needed || "";
+        const detail = parties || about || issue || won || law || holding || needed
+          ? `<div class="case-more">
+              ${parties ? `<p><strong>Parties.</strong> ${parties}</p>` : ""}
+              ${about ? `<p><strong>About the case.</strong> ${about}</p>` : ""}
+              ${issue ? `<p><strong>Issue.</strong> ${issue}</p>` : ""}
+              ${won ? `<p><strong>Who won.</strong> ${won}</p>` : ""}
+              ${law ? `<p><strong>Law used.</strong> ${law}</p>` : ""}
+              ${holding ? `<p><strong>Why we cite it.</strong> ${holding}</p>` : ""}
+              ${needed ? `<p><strong>Why delegated law-making was on these facts.</strong> ${needed}</p>` : ""}
+              ${c.point ? `<p><strong>Remember.</strong> ${c.point}</p>` : ""}
+            </div>`
+          : `<span>${c.point}</span>`;
+        return `<div class="case${parties || about || won ? " case-full" : ""}"><div><strong>${c.name}</strong><div class="search-query">${c.citation || ""}</div></div>${detail}</div>`;
+      })
       .join("");
     const pyqs = (topic.pyqs || [])
       .map(
@@ -308,14 +327,19 @@
           : ""
       }
       ${window.LLBTimeline ? window.LLBTimeline.renderForTopic(topic.id) : ""}
-      <h2 class="section-title">Diagram</h2>
-      ${window.LLBDiagrams.render(topic.diagram)}
+      ${(() => {
+        const diagrams = topic.diagrams || (topic.diagram ? [topic.diagram] : []);
+        if (!diagrams.length) return "";
+        const heading = diagrams.length > 1 ? "Diagrams" : "Diagram";
+        return `<h2 class="section-title">${heading}</h2>${diagrams.map((d) => window.LLBDiagrams.render(d)).join("")}`;
+      })()}
       ${
         topic.mnemonic
           ? `<aside class="mnemonic"><h3>Memory hook · ${topic.mnemonic.name}</h3><p><strong>${topic.mnemonic.hook}</strong></p><p>${topic.mnemonic.recite || ""}</p></aside>`
           : ""
       }
       <h2 class="section-title">Landmark cases / statutes</h2>
+      <p class="note">Each case names the parties, the original dispute, the issue, who won, and the law used — the same brief used on LLB-I. Plaintiff / defendant / petitioner / appellant are defined once on <button type="button" class="text-link" data-nav="resources">Resources</button>. A statute row is labelled as not a lawsuit.</p>
       <div class="cases">${cases}</div>
       <h2 class="section-title">CCS-style questions (public themes)</h2>
       <p class="note">Worded from public PYQ themes (blogs/indexes). Unique/Nitin and primary textbooks are not reproduced. Write your own English; confirm the year’s paper with college. Cites flagged VERIFY need a judgment PDF or India Code check before the hall.</p>
@@ -533,7 +557,12 @@
           t.summary,
           t.explainer,
           t.mnemonic && t.mnemonic.hook,
-          (t.cases || []).map((c) => c.name).join(" "),
+          (t.cases || []).map((c) => [c.name, c.sides, c.claim, c.won, c.point].filter(Boolean).join(" ")).join(" "),
+          window.LLBCaseParties ? (t.cases || []).map((c) => window.LLBCaseParties[c.name] || "").join(" ") : "",
+          window.LLBCaseNotes ? (t.cases || []).map((c) => {
+            const n = window.LLBCaseNotes[c.name] || {};
+            return [n.about, n.issue, n.won, n.law, n.holding, n.needed].filter(Boolean).join(" ");
+          }).join(" ") : "",
           (t.tags || []).join(" "),
           window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : ""
         ]

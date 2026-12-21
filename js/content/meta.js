@@ -58,6 +58,10 @@
       return `<article class="topic" id="topic-publishers" data-jump="publishers">
         <p class="kicker">Bhawana’s shelf · then Unique drill · then extras</p>
         <h1>Primary textbooks, exam drill, secondary refs</h1>
+        <aside class="note" id="case-roles">
+          <h3>Plaintiff, defendant, appellant</h3>
+          <p>The <strong>plaintiff</strong> is the person who files a civil suit. The <strong>defendant</strong> is the person sued. In a writ petition the same two sides are usually called the <strong>petitioner</strong> and the <strong>respondent</strong>. In a criminal case the <strong>prosecution</strong>, often the State, brings the case, and the person charged is the <strong>accused</strong>. If the case goes on appeal, the <strong>appellant</strong> challenges the earlier decision and the <strong>respondent</strong> is the other side. The first name in the case title is often the appellant, so it is not always the original plaintiff. Each case card names the parties. This note is not repeated on every card.</p>
+        </aside>
         <p class="lede">Spine = official CCS recommended books (syllabus PDF w.e.f. 2017–18, CDN Aug 2025) plus bare Acts. Confirm the exact edition on the <strong>HLM list</strong> for your batch. Site prose is original — it does not reproduce Unique/Nitin or textbook paragraphs. Track new content in <button type="button" class="text-link" data-nav="logbook">Logbook</button>.</p>
 
         <h2 class="section-title">1. Official CCS books → teaching spine (buy / use)</h2>
