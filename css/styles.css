@@ -480,6 +480,10 @@ button.log-title:hover { color: var(--gold-2); }
 }
 .case strong { font-size: 0.95rem; }
 .case span { color: var(--muted); font-size: 0.9rem; }
+.case.case-full { grid-template-columns: minmax(140px, 220px) 1fr; align-items: start; }
+.case-more p { margin: 0 0 6px; color: var(--muted); font-size: 0.9rem; line-height: 1.4; }
+.case-more p:last-child { margin-bottom: 0; }
+.case-more strong { color: var(--ink); font-size: 0.82rem; }
 
 .pyq {
   border: 1px solid var(--line);
@@ -897,6 +901,108 @@ button.log-title:hover { color: var(--gold-2); }
 .tl-school-realist { color: #c4a0ff; border-color: #c4a0ff; }
 .tl-school-marx { color: var(--crimson); border-color: var(--crimson); }
 .tl-school-sources { color: var(--muted); border-color: var(--gold-2); }
+
+/* Delegated legislation — chain, 5W, gates */
+.dl-5w {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(148px, 1fr));
+  gap: 8px;
+  margin: 0 0 16px;
+}
+.dl-5w > div {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: var(--elev-2);
+}
+.dl-5w b {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.dl-chain {
+  display: grid;
+  gap: 0;
+}
+.dl-stage {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 12px 14px;
+  background: var(--elev-2);
+}
+.dl-stage h4 {
+  margin: 0 0 6px;
+  font-family: var(--display);
+  font-size: 1.05rem;
+}
+.dl-stage p { margin: 0 0 6px; }
+.dl-stage p:last-child { margin-bottom: 0; }
+.dl-stage .who {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 4px;
+}
+.dl-stage .ex {
+  color: var(--muted);
+  font-size: 0.88rem;
+  border-top: 1px dashed var(--line);
+  margin-top: 8px;
+  padding-top: 8px;
+}
+.dl-arrow {
+  text-align: center;
+  color: var(--gold);
+  font-family: var(--mono);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  padding: 6px 0;
+}
+.dl-split, .dl-ppj {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 4px 0;
+}
+.dl-ppj { grid-template-columns: repeat(3, 1fr); }
+.dl-stage.ok {
+  border-color: var(--teal);
+  background: color-mix(in srgb, var(--teal) 12%, var(--elev-2));
+}
+.dl-stage.no {
+  border-color: var(--crimson);
+  background: color-mix(in srgb, var(--crimson) 12%, var(--elev-2));
+}
+.dl-stage.gate {
+  border-style: dashed;
+  border-color: var(--gold);
+  background: color-mix(in srgb, var(--gold) 10%, var(--elev-2));
+}
+.dl-cond {
+  list-style: none;
+  margin: 8px 0 14px;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+.dl-cond li {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--elev);
+}
+.dl-cond b { color: var(--gold-2); }
+@media (max-width: 720px) {
+  .dl-split, .dl-ppj { grid-template-columns: 1fr; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }

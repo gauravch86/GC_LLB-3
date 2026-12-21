@@ -26,6 +26,9 @@
   const one = ico("gold", `<circle cx="32" cy="32" r="16" fill="none" stroke="currentColor" stroke-width="2"/><path d="M32 22 V42" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>`);
   const coast = ico("blue", `<path d="M6 40 L16 28 L24 38 L34 22 L44 36 L58 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M8 48 H56" stroke="var(--gold)" stroke-width="2.4" stroke-linecap="round"/>`);
   const shelf = ico("teal", `<path d="M6 28 H40 V48 H6 Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="M40 36 H58 V48 H40" fill="none" stroke="var(--gold)" stroke-width="2"/>`);
+  const clock = ico("blue", `<circle cx="32" cy="32" r="18" fill="none" stroke="currentColor" stroke-width="2"/><path d="M32 20 V32 L40 36" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>`);
+  const chain = ico("gold", `<path d="M18 30 C12 30 12 42 18 42 H28 C34 42 34 30 28 30 H18" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M36 22 C30 22 30 34 36 34 H46 C52 34 52 22 46 22 H36" fill="none" stroke="currentColor" stroke-width="2.2"/>`);
+  const baton = ico("crimson", `<circle cx="18" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="46" cy="32" r="8" fill="none" stroke="currentColor" stroke-width="2"/><path d="M26 32 H38" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/><path d="M38 32 L34 28 M38 32 L34 36" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>`);
 
   function step(n, icon, title, line) {
     return `<div class="tl-step"><span class="tl-step-n">${n}</span>${icon}<b>${title}</b><small>${line}</small></div>`;
@@ -225,6 +228,62 @@
       `<p><strong>Break it down.</strong> “Basic structure” here means a part of the Constitution that an amendment cannot destroy. The Court puts judicial review in that category. So a clause that says “no High Court” is void. Tribunals remain useful. They are not the last word, and they are not a substitute that deletes the writ. You go to the tribunal first. A challenge to the tribunal’s decision lies to a Division Bench of the High Court under 226 and 227.</p>
       <p><strong>What this pushed back against.</strong> Sampath Kumar’s comfort with ousting the High Court, and the exclusion clauses written in 1976.</p>
       <p class="tl-exam-line"><strong>One line for the exam.</strong> L. Chandra Kumar, 1997 — Articles 226, 227, and 32 cannot be ousted. Tribunal first, then the High Court.</p>`
+    ),
+    "a-delegated|1932|Donoughmore Committee": card(
+      "Donoughmore Committee", "1932", "Keep the machine, name the brakes",
+      `<div class="tl-cols">${step("1", clock, "Parliament is full", "Ministers are already writing the details.")}${step("2", paper, "Do not kill DL", "Publish it, lay it, let a court see it.")}</div>`,
+      "It is 1932. The UK Committee on Ministers’ Powers looks at a House that no longer writes every rule. It does not tell Parliament to take the pen back. It names the brakes: publication, laying on the table, judicial review. Independent India inherits that anxiety, not a ban. Say it back: Donoughmore, 1932, DL is inevitable, uncontrolled DL is not.",
+      `<p><strong>Break it down.</strong> Nineteenth-century Dicey treated wide ministerial law-making as a threat to the Rule of Law. By 1932 the welfare State had already made that stance look antique. Donoughmore’s job is to admit the practice and to list the controls. India never copied the report as a statute. The three boxes you recite — parliamentary, procedural, judicial — are the same family of brakes.</p>
+      <p><strong>What this pushed back against.</strong> Two opposite fantasies: “the executive may not make law at all,” and “once Parliament is busy, nobody watches the rules.”</p>
+      <p class="tl-exam-line"><strong>One line for the exam.</strong> Donoughmore, 1932 — DL stays; publication, laying, and review are the brakes India still recites.</p>`
+    ),
+    "a-delegated|1951|In re Delhi Laws Act": card(
+      "In re Delhi Laws Act", "1951", "Delegation yes, abdication no",
+      `<div class="tl-cols">${step("1", paper, "Parent keeps policy", "Legislature must set the policy and a standard.")}${step("2", chain, "Delegate fills details", "Extension and ancillary rules may be handed on.")}${step("3", closed, "No blank cheque", "The essential legislative function cannot be given away.")}</div>`,
+      "It is 1951. Seven judges. Part C States need laws. Parliament lets the executive extend and modify existing Acts. The Court splits the picture: you may delegate the filling-in; you may not abdicate the essential legislative function. Policy and a standard stay with the House. Say it back: Delhi Laws, 1951, delegation yes, abdication no.",
+      `<p><strong>Break it down.</strong> This is the fountain, not a side-note. The Constitution has no separate “delegated legislation” article. Power to make law sits in Articles 245–246. The Court reads a practical permission to let the executive write details, and a constitutional stop: the legislature must still decide the policy and leave an intelligible principle. Later cases are footnotes to that split — Bagla and Gwalior Rayon on the save, Hamdard on the fail, Rajnarain on not rewriting the Act.</p>
+      <p><strong>What this pushed back against.</strong> Both “any delegation is unconstitutional” and “Parliament may hand the whole pen to a Minister.”</p>
+      <p class="tl-exam-line"><strong>One line for the exam.</strong> In re Delhi Laws Act, 1951 — delegation of ancillary power, yes; abdication of the essential legislative function, no.</p>`
+    ),
+    "a-delegated|1954|Rajnarain Singh": card(
+      "Rajnarain Singh", "1954", "Switch the light; do not rewire the house",
+      `<div class="tl-cols">${step("1", door, "Extend to a new room", "Pulling a trigger / notifying an area can be allowed.")}${step("2", crossPaper, "Do not rewrite the Act", "Essential features are not a Minister’s to modify.")}</div>`,
+      "It is 1954. Patna Administration. The executive is asked to extend a law to an area, and tempted to change what the law actually does. The Court allows the trigger. It does not allow modification of essential features. Picture: you may switch the light on for a new room; you may not rewire the house. Say it back: Rajnarain, 1954, extension yes, essential modification no.",
+      `<p><strong>Break it down.</strong> This is the home of two exam labels. <em>Conditional legislation</em> — the legislature has already written the law; the executive finds a fact or pulls a trigger (a date, an area). That is less objectionable than true delegated legislation. A <em>Henry VIII</em> clause — power to modify the parent Act itself — is the dangerous extra. Delhi Laws had already been uneasy about it. Rajnarain makes the working rule: extension is one thing; changing the essential features is abdication by another name. Same year, <em>Harishankar Bagla</em> saves a wide “necessary or expedient” clause because the Essential Supplies Act already stated the policy. Pair them: wide words can live; rewriting the Act cannot.</p>
+      <p><strong>What this pushed back against.</strong> Treating every notification as a free rewrite of the parent.</p>
+      <p class="tl-exam-line"><strong>One line for the exam.</strong> Rajnarain Singh, 1954 — you may extend an Act to a new area; you may not modify its essential features.</p>`
+    ),
+    "a-delegated|1960|Hamdard Dawakhana": card(
+      "Hamdard Dawakhana", "1960", "A blank line is not a standard",
+      `<div class="tl-cols">${step("1", paper, "The Act lists diseases", "Parliament named some.")}${step("2", crossPaper, "“Or any other disease”", "The executive could fill the blank. No intelligible principle.")}</div>`,
+      "It is 1960. Drugs and Magic Remedies. Parliament lists diseases whose advertisements are restricted, then adds “or any other disease.” That blank is not a policy. It is a cheque. The Court treats it as excessive delegation (there is also a speech/trade overlay — do not collapse the two heads). Say it back: Hamdard, 1960, no standard, clause dies.",
+      `<p><strong>Break it down.</strong> Excessive delegation is the name for a parent that did not keep the essential legislative function. The test is not “are the words wide?” Bagla’s words were wide and lived, because the policy was elsewhere in the Act. Hamdard’s tag-on phrase left the executive to decide <em>which</em> diseases would be covered. That choice was the policy. Flag <strong>VERIFY</strong> if you need the exact statutory words or the Article 19 holding in the hall — the teaching use of the case is the failed-standard specimen.</p>
+      <p><strong>What this pushed back against.</strong> “Parliament mentioned a topic, so anything the executive adds on that topic is fine.”</p>
+      <p class="tl-exam-line"><strong>One line for the exam.</strong> Hamdard Dawakhana, 1960 — “or any other disease” had no intelligible standard. Excessive delegation.</p>`
+    ),
+    "a-delegated|1974|Gwalior Rayon": card(
+      "Gwalior Rayon", "1974", "Can the court see a standard?",
+      `<div class="tl-cols">${step("1", paper, "Read the whole Act", "Preamble, scheme, other sections.")}${step("2", shield, "Intelligible principle", "If a policy is visible, the delegation lives.")}</div>`,
+      "It is 1974. Gwalior Rayon. The exam phrase arrives: <em>intelligible principle</em>. The court does not hunt for a single magic subsection. It reads the Act as a whole. If a policy and a standard can be seen, the first hop lives. Say it back: Gwalior Rayon, 1974, intelligible principle.",
+      `<p><strong>Break it down.</strong> This is the save-side of Hamdard. Delhi Laws required the legislature to keep the essential function. Gwalior Rayon tells you how a later court looks for it: not “did one clause say ‘policy’,” but “can a reader of the Act know what the delegate is supposed to be doing?” Taxing clauses still get extra caution in the teaching. Do not recite this case as a licence for a blank cheque.</p>
+      <p><strong>What this pushed back against.</strong> Striking every wide rule-making clause just because it used words like “as it deems fit,” without reading the rest of the statute.</p>
+      <p class="tl-exam-line"><strong>One line for the exam.</strong> Gwalior Rayon, 1974 — if the court can read an intelligible principle from the Act, the delegation stands.</p>`
+    ),
+    "a-delegated|1986|A.K. Roy": card(
+      "A.K. Roy", "1986", "The authorised mind cannot photocopy the key",
+      `<div class="tl-flow">${step("1", paper, "Parent", "Prosecution needs written consent of the Government or a person it authorises.")}${step("2", person("good"), "Authorised officer", "That mind must be applied.")}${step("3", baton, "Food Inspector", "Cannot receive a further hop of that consent power.")}</div>`,
+      "It is 1986. Prevention of Food Adulteration Act. No prosecution without written consent of the Government, or of a person authorised in that behalf. The authorised officer tries to let a Food Inspector carry the consent. The Court says no. A named or authorised person applies their own mind. They cannot mint a further receiver. Say it back: A.K. Roy, 1986, no second hop of consent.",
+      `<p><strong>Break it down.</strong> This is sub-delegation, not excessive delegation. The parent’s first hop (Government → authorised person) is allowed by the section itself. The illegal move is the extra hop (authorised person → Food Inspector). Maxim: <em>delegatus non potest delegare</em>. Legislative and quasi-legislative powers are strict. Administrative staffing (inspections, serving notices) is easier. Consent to launch a prosecution is not a clerical stamp. Quote the section from India Code if the facts paper gives you a number.</p>
+      <p><strong>What this pushed back against.</strong> “Once the Government has authorised someone, that someone may run the power through the whole department.”</p>
+      <p class="tl-exam-line"><strong>One line for the exam.</strong> A.K. Roy, 1986 — the authorised officer must apply their own mind; they cannot pass the consent power to a Food Inspector.</p>`
+    ),
+    "a-delegated|1994|Sahni Silk": card(
+      "Sahni Silk", "1994", "One hop too many",
+      `<div class="tl-flow">${step("1", paper, "ESI Act", "Corporation may authorise the DG or an officer.")}${step("2", person("good"), "Director General", "A permitted receiver.")}${step("3", baton, "Regional Director", "A further hop the Act did not write.")}</div>`,
+      "It is 1994. Employees’ State Insurance. The statute lets the Corporation authorise the Director General, or another officer, to exercise a power. The Corporation authorises the DG. The DG then authorises Regional Directors. That second hand-off is void. The Act listed who may receive the power; they cannot mint a further receiver. Say it back: Sahni Silk, 1994, Corporation → DG → Regional Director, one hop too many.",
+      `<p><strong>Break it down.</strong> Pair this with A.K. Roy as the baton pair. The maxim is the same. The picture is a chain with one link too many. If the parent had said “the DG may authorise a Regional Director,” the third box would be green. Silence, after a named list, is a red light. Do not confuse this with the first-hop question (did Parliament keep a policy?). That is Delhi Laws / Hamdard. This is: did the first delegate stay inside the list of people the parent named?</p>
+      <p><strong>What this pushed back against.</strong> Treating an internal office order as if it were a statutory sub-delegate.</p>
+      <p class="tl-exam-line"><strong>One line for the exam.</strong> Sahni Silk, 1994 — when the Act names who may receive the power, that person cannot pass it on. Delegatus non potest delegare.</p>`
     ),
     "p-sea|1951|ICJ": card(
       "ICJ", "1951", "A straight line on a jagged coast",

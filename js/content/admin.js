@@ -198,37 +198,219 @@
         readAs: "Unit II · delegated legislation",
         unit: 2,
         yield: "high",
-        tags: ["delegated legislation", "excessive delegation", "controls"],
-        title: "Delegated Legislation — necessity, constitutionality, controls",
-        summary: "Why legislatures delegate, the constitutional limit (no abdication of essential legislative function), and the three controls — parliamentary, procedural, and judicial. Outline necessity → limits → controls every time; this is a perennial 20-marker.",
-        explainer: `<p>Delegated (subordinate) legislation is law made by the executive (or another delegate) under a parent Act. Forms: rules, regulations, bye-laws, notifications, schemes, sometimes orders of general application. It is not an individual administrative order; if the instrument is general, prospective, and norm-creating, treat it as DL.</p>
-        <p><strong>Necessity (list):</strong> pressure on parliamentary time; technicality (environment, telecom, tax rates); need to experiment and update; emergency; local variation. The alternative is either a 2,000-page Act every session or a frozen statute.</p>
-        <p><strong>Constitutionality.</strong> The legislature cannot abdicate its essential legislative function: it must set the <em>policy</em> and a <em>standard/intelligible principle</em> for the delegate. <em>In re Delhi Laws Act</em> 1951 is the fountain. Later cases (Raj Narain Singh, Gwalior Rayon, Hamdard Dawakhana as a limit example) fill the bookshelf — pick two you have actually read. Excessive delegation is void. Power to modify the Act (Henry VIII clauses) is suspect and must be tightly read. Taxing power and penal provisions have extra caution in the teaching (penal DL often needs clear parent authority).</p>
-        <p><strong>Controls — always three boxes:</strong></p>
+        tags: ["delegated legislation", "sub-delegation", "excessive delegation", "controls", "delegatus"],
+        title: "Delegated Legislation — necessity, constitutionality, controls, sub-delegation",
+        summary: "Why legislatures delegate, the constitutional limit (no abdication of the essential legislative function), when a delegate may pass the baton (sub-delegation), and the three controls — parliamentary, procedural, and judicial. Recite WHY → WHAT → GATE → PPJ. This is a perennial 20-marker.",
+        youtube: [
+          { title: "Delhi Laws and the constitutional limit", search: "In re Delhi Laws Act 1951 delegated legislation India" },
+          { title: "Sub-delegation / delegatus", search: "delegatus non potest delegare India A.K. Roy Sahni Silk" },
+          { title: "Three controls over DL", search: "parliamentary procedural judicial control delegated legislation India" }
+        ],
+        explainer: `<div class="dl-5w" role="list">
+          <div role="listitem"><b>Why</b> Parliament has no time, no lab, and no municipal office. Necessity is the fuel, never a blank cheque.</div>
+          <div role="listitem"><b>What</b> The executive (or another delegate) makes general, prospective norms under a parent Act — rules, regulations, bye-laws, notifications, schemes.</div>
+          <div role="listitem"><b>How</b> Act sets policy + a standard → delegate gazettes the instrument → three controls (PPJ) keep it legitimate.</div>
+          <div role="listitem"><b>When</b> After the parent is passed, and only inside its four corners. Sub-delegation only if that parent authorises the extra hop.</div>
+          <div role="listitem"><b>History</b> Dicey feared it; Donoughmore (1932) named the safeguards; Delhi Laws (1951) is the Indian fountain; A.K. Roy / Sahni Silk police the baton.</div>
+        </div>
+        <p><strong>What it is.</strong> Delegated (subordinate) legislation is law made by the executive or another delegate under a parent Act. Forms: rules, regulations, bye-laws, notifications, schemes, orders of general application. Test: is the instrument <em>general, prospective, and norm-creating</em>? If yes, treat it as DL. A demolition notice to one building, a licence refusal to one trader, a transfer order to one officer — those are individual administrative acts, not DL. Article 13’s definition of “law” includes order, bye-law, rule, regulation, notification — so DL is “law” for fundamental-rights purposes. There is no separate Constitution article that “creates” DL; it is inferred from legislative power (Arts. 245–246) plus practical necessity.</p>
+        <p><strong>Why legislatures delegate (necessity — always list, always with an example).</strong></p>
         <ul>
-          <li><strong>Parliamentary:</strong> laying on the table (simple, negative, affirmative procedures); scrutiny committees; question hour; repeal of the parent or the rule. Laying is not always a condition of validity unless the parent Act says so — a favourite trick.</li>
-          <li><strong>Procedural:</strong> prior publication, consultation, gazetting (General Clauses Act s. 23 flavour for previous publication where required). Failure of mandatory procedure can kill the rule; directory procedure may not. <em>Govindlal Chhaganlal Patel</em> and later cases on “shall be published” — <strong>VERIFY</strong> before you treat publication as always mandatory.</li>
-          <li><strong>Judicial:</strong> ultra vires (parent Act, Constitution, mala fide, unreasonableness in the Kruse v. Johnson / Indian Art. 14 sense, sub-delegation if the parent forbids it — delegatus non potest delegare). Courts do not sit as a second legislature on policy wisdom, but they will strike a rule that goes beyond the Act or is arbitrary. <em>Indian Express / State of T.N. v. P. Krishnamurthy</em> neighbourhood on how to judge rules — use your Takwani illustrations.</li>
+          <li><strong>Time.</strong> A Finance Bill cannot hard-code every form, every exemption circular, every procedural date.</li>
+          <li><strong>Technicality.</strong> Emission limits, spectrum, food standards, tax computation — the House is not a laboratory. Example: Environment (Protection) Act 1986 sets the policy (protect and improve the environment); the Central Government writes the rules on hazardous waste, coastal regulation, environmental clearances.</li>
+          <li><strong>Experiment and update.</strong> A speed limit, a fee, a list of notifiable diseases can move without a new Act every session.</li>
+          <li><strong>Emergency.</strong> Epidemic Diseases Act 1897-style regulations, disaster-management directions — the parent is already there; the delegate fills the hour. (Quote the actual parent on the facts you are given.)</li>
+          <li><strong>Local variation.</strong> Municipal bye-laws and university ordinances: the same State Act, different towns and campuses.</li>
         </ul>
-        <p><strong>Conditional legislation vs DL:</strong> legislature has done the law; the executive only pulls the trigger on a fact (extension of the Act to an area). Teaching distinction: less objectionable than true DL. Do not over-invest unless the question asks.</p>
-        <p><strong>Close:</strong> necessity is not a blank cheque. The parent supplies policy; three controls supply legitimacy. Name one case per control if you can.</p>`,
+        <p>The alternative is a 2,000-page Act every session, or a frozen statute. Necessity explains the <em>practice</em>. It does not save a parent that gave away the essential legislative function.</p>
+        <p><strong>How it happens — the chain (draw this in the margin).</strong> People elect a legislature → the legislature passes a <em>parent Act</em> containing a rule-making clause (“the Central Government may, by notification, make rules to carry out the purposes of this Act”) → that first delegate (Centre, State, a Board, a municipality, a university) gazettes the instrument → <em>optionally</em> a further officer is asked to make more norms or to exercise the same power → Parliament, procedure, and the court each take a look. The year-rail below is the history of that chain. The first diagram is the same chain as a picture.</p>
+        <p><strong>When / conditions for a valid first delegation.</strong></p>
+        <ul class="dl-cond">
+          <li><b>1. Competence.</b> The legislature itself must have the subject (Union / State / Concurrent list). You cannot delegate what you do not own.</li>
+          <li><b>2. Policy + intelligible principle.</b> The parent must set the policy and a standard the court can read — preamble, long title, other sections, the scheme. <em>In re Delhi Laws Act</em> 1951 (fountain); <em>Harishankar Bagla</em> 1954 and <em>Gwalior Rayon</em> 1974 (a visible standard saves the clause). No standard → excessive delegation → void (<em>Hamdard Dawakhana</em> 1960, “or any other disease”).</li>
+          <li><b>3. No abdication / no rewriting the Act.</b> Henry VIII clauses (power to modify the parent itself) are read tightly. <em>Rajnarain Singh</em> 1954: you may extend an Act to a new area; you may not modify its essential features.</li>
+          <li><b>4. Intra vires twice.</b> The instrument must sit inside the parent <em>and</em> inside the Constitution (especially Arts. 14, 19, 21). DL is law; it can violate a fundamental right the same way a section can.</li>
+          <li><b>5. Extra caution zones.</b> Tax, penalty, and essential policy choices. Teaching rule: penal and taxing DL needs clear parent authority, not a hopeful implication. <em>Avinder Singh</em> 1979 neighbourhood on tax — <strong>VERIFY</strong> the exact sentence you quote.</li>
+          <li><b>6. Mandatory procedure.</b> Where the parent or General Clauses Act s. 23 requires previous publication, skipping it can kill the rule. Directory formalities may not. <em>Govindlal Chhaganlal Patel</em> 1976 — “shall be published” in the named paper was treated as mandatory on those facts. Do not recite “publication is always mandatory” without the parent’s words.</li>
+          <li><b>7. Sub-delegation only with authority.</b> See the gate below. <em>Delegatus non potest delegare.</em></li>
+        </ul>
+        <p><strong>Sub-delegation — the baton.</strong> The first delegate has already received a power the Constitution gave to the legislature. The maxim <em>delegatus non potest delegare</em> means: a delegate cannot further delegate, <em>unless</em> the parent Act authorises it (express words or a necessary implication). The anxiety is abdication twice over — Parliament already stepped back; the Minister cannot vanish as well.</p>
+        <p>Ask four questions every time:</p>
+        <ul>
+          <li><strong>Did the parent allow a further hop?</strong> “The Government may authorise any officer” is a green light for that officer. Silence is usually a red light for <em>legislative</em> power.</li>
+          <li><strong>Did it name a person?</strong> If the Act says “the Director General” or “a person authorised by the Government,” that named/authorised mind must be applied. They cannot mint a third receiver. <em>A.K. Roy v. State of Punjab</em> 1986 (Prevention of Food Adulteration Act — written consent to prosecute; the authorised officer could not pass the consent power to a Food Inspector). <em>Sahni Silk Mills v. ESI Corporation</em> 1994 (Corporation may authorise the Director General or an officer; DG then authorised Regional Directors — one hop too many).</li>
+          <li><strong>Is the second hop legislative or merely administrative?</strong> Making a further general rule is strict. Filling a form, inspecting a factory, serving a notice, a ministerial act — courts imply staffing more readily. Do not collapse the two. A favourite 10-marker is exactly this distinction.</li>
+          <li><strong>Has the first delegate kept residual control?</strong> Even where sub-delegation is allowed, an open-ended “do whatever you like, I have left the building” smells of abdication. Guidelines, a right to resume the power, and staying within the same parent limits matter.</li>
+        </ul>
+        <p><strong>Worked examples (say them in the hall).</strong></p>
+        <ul>
+          <li><strong>Environment.</strong> EPA 1986 → Central Government rules → CPCB / SPCB functions the Act or rules actually confer. If a Chairman of a Board then writes a new criminal offence no parent ever authorised, that is not “administration”; that is a void second legislature.</li>
+          <li><strong>University.</strong> State Universities Act → Executive Council ordinances → Registrar’s office hours. The last hop is administrative. A Registrar inventing a new disqualification for a degree, if the Act reserved that to the Council, is legislative sub-delegation without authority.</li>
+          <li><strong>Municipal bye-law.</strong> Municipalities Act → Council bye-law on street hawking. A zonal officer “clarifying” the bye-law by a circular that bans a trade the bye-law never banned is a quiet, illegal sub-delegate.</li>
+          <li><strong>Food / ESI.</strong> A.K. Roy and Sahni Silk are the two names to tattoo: named officer, one authorised hop, no further baton.</li>
+        </ul>
+        <p><strong>Conditional legislation vs DL vs sub-delegation.</strong> Conditional legislation: the legislature has already made the law; the executive only finds a fact or pulls a trigger (“this Act shall come into force on a date the Government notifies”; “extend this Act to the notified area”). Teaching: less objectionable than true DL, because the policy is already on the page. DL: the delegate is still writing norms. Sub-delegation: a delegate who already holds DL (or a named power) tries to hand that power on. Keep the three boxes separate; CCS loves a mix-up.</p>
+        <p><strong>Controls — always three boxes, one illustration each.</strong></p>
+        <ul>
+          <li><strong>Parliamentary.</strong> Laying on the table (simple laying; negative procedure — rule lives unless the House votes it down; affirmative — rule lives only if the House approves). Scrutiny committees. Question hour. Repeal of the parent or the rule. <em>Trick:</em> laying is not a condition of validity unless the parent Act says so.</li>
+          <li><strong>Procedural.</strong> Previous publication, consultation, gazetting. Mandatory skip can kill; directory skip may not. Govindlal on named-paper publication.</li>
+          <li><strong>Judicial.</strong> Ultra vires the parent; ultra vires the Constitution; mala fide; unreasonableness / Art. 14 arbitrariness; failure of mandatory procedure; unauthorised sub-delegation. Courts do not sit as a second legislature on policy wisdom. <em>State of T.N. v. P. Krishnamurthy</em> (2006) 4 SCC 517 is the modern checklist — <strong>VERIFY</strong> the exact heads before you number them in the hall. English ancestor for bye-law unreasonableness: <em>Kruse v. Johnson</em>.</li>
+        </ul>
+        <p><strong>History in one breath</strong> (the rail below is the same story with pictures). 19th-century Dicey treated wide ministerial law-making as a threat to the Rule of Law. The UK Donoughmore Committee on Ministers’ Powers (1932) did not kill DL; it named the safeguards (publication, laying, review). Independent India, a welfare and planning State, exploded the practice. The Constitution never banned it; Art. 13 folded it into “law.” <em>In re Delhi Laws Act</em> 1951 is the 7-judge fountain: delegation of ancillary power, yes; abdication of the essential legislative function, no. 1954 splits the two tools (Bagla saves a wide essential-supplies clause because policy is in the Act; Rajnarain blocks modification of essential features). Hamdard 1960 is the failed-standard specimen. Gwalior Rayon 1974 coins the exam phrase “intelligible principle.” 1986 and 1994 are the sub-delegation pair.</p>
+        <p><strong>When was DL actually needed — read the case cards.</strong> Each landmark below now names the parties, the original dispute, the issue, who won, and the law used. For this topic a sixth line tells you <em>why the parent had to leave details to the executive on those facts</em> — Part C territories (Delhi Laws), essential supplies (Bagla), a growing town (Rajnarain), a shifting disease list (Hamdard), inter-State tax schedules (Gwalior Rayon), local food prosecutions (A.K. Roy), regional ESI recoveries (Sahni Silk), a local market notification (Govindlal), State mineral concessions (Krishnamurthy). Necessity explains the clause. It never saves a blank, a rewrite of essential features, or a second hop the Act did not write. The compare table under Diagrams is the same list as a grid.</p>
+        <p><strong>Close / 20-marker architecture.</strong> Necessity is not a blank cheque. The parent supplies policy. Sub-delegation needs a statutory green light. Three controls supply legitimacy. Name Delhi Laws, one failed-standard case (Hamdard), one sub-delegation case (A.K. Roy or Sahni Silk), and one control illustration. Recite <strong>N-L-SUB-PPJ</strong>.</p>`,
         analogy: {
-          title: "Config files under a charter",
-          body: "The parent Act is the charter. Rules are config.yaml. Necessity: charters cannot hard-code every timeout. Constitution: the charter must still state the policy (no empty ‘executive may do whatever’). Parliamentary control is code review; publication is the changelog; judicial review is CI rejecting a config that exceeds the charter or fails Art. 14 lint."
+          title: "Config files under a charter — and who may mint another config",
+          body: "The parent Act is the charter. Rules are config.yaml. Necessity: charters cannot hard-code every timeout. Constitution: the charter must still state the policy (no empty ‘executive may do whatever’). Sub-delegation: a module that received write-access cannot mint another module’s write-access unless the charter says so — that is delegatus non potest delegare. A named officer is a named key; they cannot photocopy the key for a junior. Parliamentary control is code review; publication is the changelog; judicial review is CI rejecting a config that exceeds the charter, skips a mandatory hook, or passes the baton without authority."
         },
         diagram: {
           type: "vflow",
-          title: "DL 20-marker spine",
-          steps: ["Necessity (why delegate)", "Limit: essential legislative function (Delhi Laws)", "Parliamentary control (laying/committees)", "Procedural control (publish/consult)", "Judicial ultra vires"]
+          title: "20-marker spine — recite in this order",
+          steps: [
+            "WHY — necessity list + one example",
+            "WHAT — general / prospective / norm-creating",
+            "LIMIT — essential legislative function (Delhi Laws)",
+            "GATE — sub-delegation only with authority (delegatus)",
+            "PPJ — parliamentary, procedural, judicial",
+            "CLOSE — necessity is not a blank cheque"
+          ]
         },
+        diagrams: [
+          {
+            type: "html",
+            title: "How delegation and sub-delegation happen — the chain",
+            html: `<div class="dl-chain" aria-label="How delegated legislation and sub-delegation happen">
+            <div class="dl-stage">
+              <span class="who">Step 1 · Who starts it</span>
+              <h4>People → Parliament / State Legislature</h4>
+              <p>Passes the <em>parent Act</em>. Must keep the <strong>policy</strong> and an <strong>intelligible principle</strong>. This is the essential legislative function. It cannot be given away.</p>
+            </div>
+            <div class="dl-arrow" aria-hidden="true">↓ charter / rule-making clause</div>
+            <div class="dl-stage">
+              <span class="who">Step 2 · What the Act says</span>
+              <h4>“The Government may, by notification, make rules to carry out this Act”</h4>
+              <p>Names the first delegate and the form: rules, regulations, bye-laws, notifications, schemes. Henry VIII extra: power to <em>modify the Act itself</em> — read it tightly (Rajnarain).</p>
+            </div>
+            <div class="dl-split">
+              <div class="dl-stage ok">
+                <span class="who">Valid first hop</span>
+                <h4>Policy is on the page</h4>
+                <p>Bagla / Gwalior Rayon: a standard the court can see. Necessity (time, tech, emergency, local) explains why the hop exists.</p>
+              </div>
+              <div class="dl-stage no">
+                <span class="who">Void first hop</span>
+                <h4>Blank cheque</h4>
+                <p>Hamdard: “or any other disease” — no standard. Excessive delegation. The clause dies, and often the instrument dies with it.</p>
+              </div>
+            </div>
+            <div class="dl-arrow" aria-hidden="true">↓ the first delegate fills the details</div>
+            <div class="dl-stage">
+              <span class="who">Step 3 · First delegate (this is DL)</span>
+              <h4>Central / State Government, a Board, a University, a Municipality</h4>
+              <p>Gazettes a general, prospective instrument. Example: Environment (Protection) Act 1986 → Central Government rules. Example: Motor Vehicles Act → Central Motor Vehicles Rules.</p>
+              <p class="ex">Not DL: a licence refused to one driver, a demolition notice to one house. Those are individual orders.</p>
+            </div>
+            <div class="dl-arrow" aria-hidden="true">↓ may that delegate pass the baton?</div>
+            <div class="dl-stage gate">
+              <span class="who">Step 4 · Sub-delegation gate · delegatus non potest delegare</span>
+              <h4>A delegate cannot further delegate unless the parent authorises it</h4>
+              <p>Ask: Did the Act allow a further hop? Did it name a person (that mind must be applied)? Is the second hop legislative (strict) or merely administrative (staffing, forms, inspection — easier)? Has the first delegate kept residual control?</p>
+            </div>
+            <div class="dl-split">
+              <div class="dl-stage ok">
+                <span class="who">Allowed second hop</span>
+                <h4>Act says “or any officer authorised”</h4>
+                <p>The Government may authorise that officer. Filling forms, inspections, serving notices can usually be staffed. Residual control stays with the first delegate.</p>
+              </div>
+              <div class="dl-stage no">
+                <span class="who">Struck second hop</span>
+                <h4>Named officer hands the power on</h4>
+                <p><strong>A.K. Roy 1986</strong> — consent to prosecute; authorised officer could not pass that consent to a Food Inspector. <strong>Sahni Silk 1994</strong> — Corporation → DG → Regional Director. One hop too many.</p>
+              </div>
+            </div>
+            <div class="dl-arrow" aria-hidden="true">↓ legitimacy — even a valid instrument still faces three controls</div>
+            <div class="dl-ppj">
+              <div class="dl-stage">
+                <span class="who">P · Parliamentary</span>
+                <h4>Laying / committees / repeal</h4>
+                <p>Simple, negative, or affirmative laying. Laying ≠ validity unless the Act says so.</p>
+              </div>
+              <div class="dl-stage">
+                <span class="who">P · Procedural</span>
+                <h4>Publish / consult / Gazette</h4>
+                <p>Previous publication where required. Mandatory skip can kill (Govindlal on those facts).</p>
+              </div>
+              <div class="dl-stage">
+                <span class="who">J · Judicial</span>
+                <h4>Ultra vires / Art. 14 / baton</h4>
+                <p>Parent, Constitution, mala fide, unreasonableness, procedure, unauthorised sub-delegation.</p>
+              </div>
+            </div>
+          </div>`
+          },
+          {
+            type: "compare",
+            title: "Do not mix the four boxes",
+            headers: ["", "Delegated legislation", "Conditional legislation", "Sub-delegation", "Individual order"],
+            rows: [
+              ["Who writes the norm?", "Delegate, under a parent", "Legislature already wrote it", "A delegate tries to hand the power on", "One officer, one person"],
+              ["What is left to the executive?", "Details, rates, forms, standards inside the policy", "A trigger / a fact (date, area)", "A second hop — only if the parent allows it", "Application of an existing rule to one case"],
+              ["Specimen", "EPA rules; MV Rules; municipal bye-laws", "“This Act comes into force on a notified date”; extend the Act to an area (Rajnarain)", "A.K. Roy (consent); Sahni Silk (ESI DG → RD)", "Licence refused; demolition notice"],
+              ["Constitutional worry", "Abdication / no intelligible principle (Hamdard)", "Usually small — policy is already on the page", "Abdication twice; named mind not applied", "Natural justice / ultra vires of that order"],
+              ["Exam label", "DL / subordinate legislation", "Conditional legislation — not a blank DL", "Delegatus non potest delegare", "Administrative action, not DL"]
+            ]
+          },
+          {
+            type: "compare",
+            title: "When was delegated law-making actually needed on the facts?",
+            headers: ["Case", "Why the parent could not hard-code everything", "What the court did with that need"],
+            rows: [
+              ["Delhi Laws 1951", "New Part C territories needed a working statute-book at once. Parliament could not rewrite every provincial Act in one session.", "Need accepted. Policy + standard must still stay with the legislature."],
+              ["Bagla 1954", "Essential supplies (cotton, food, movement) change week by week. A frozen schedule would starve the control.", "Need accepted. Wide “necessary or expedient” lived because the Act already stated the policy."],
+              ["Rajnarain 1954", "A growing town needs a municipal Act extended to a new pocket without a fresh Act each time.", "Trigger (extend) allowed. Rewriting essential features not allowed."],
+              ["Hamdard 1960", "The list of diseases in magic-remedy ads needs updating as quackery shifts.", "Need did not save a blank “or any other disease.” No intelligible standard."],
+              ["Gwalior Rayon 1974", "Inter-State sales-tax rates and local schedules are too technical for a yearly rewrite of the Central Act.", "Need accepted if an intelligible principle can be read from the Act."],
+              ["A.K. Roy 1986", "Food adulteration is local. Prosecutions must be launched by officers on the ground, not by Parliament.", "First hop (authorised officer) is the need. A further hop of the consent power is not."],
+              ["Sahni Silk 1994", "ESI recoveries run across regions. The Corporation cannot sit in one room and chase every mill.", "The Act listed who may receive the power. A Regional Director was one hop too many."],
+              ["Govindlal 1976", "A market area is local. Traders must be able to read the notification in the paper they actually use.", "Need for local DL accepted. Skipping the named publication killed that notification."],
+              ["Krishnamurthy 2006", "Mineral-concession detail (who may quarry, on what terms) is State-level and technical.", "Need does not immunise the rule. Court listed the heads on which subordinate legislation can still fall."]
+            ]
+          },
+          {
+            type: "decision",
+            title: "Sub-delegation — the baton test",
+            q: "May the first delegate pass this power on?",
+            yes: "Only if the parent Act authorises it (express or necessarily implied), the named person still applies their own mind, and residual control is not abandoned. Administrative staffing is easier than writing a further general rule.",
+            no: "Delegatus non potest delegare. A.K. Roy 1986 / Sahni Silk 1994. The second hop is void. The first instrument may still stand."
+          },
+          {
+            type: "vflow",
+            title: "20-marker spine — recite in this order",
+            steps: [
+              "WHY — necessity list + one example",
+              "WHAT — general / prospective / norm-creating",
+              "LIMIT — essential legislative function (Delhi Laws)",
+              "GATE — sub-delegation only with authority (delegatus)",
+              "PPJ — parliamentary, procedural, judicial",
+              "CLOSE — necessity is not a blank cheque"
+            ]
+          }
+        ],
         mnemonic: {
-          name: "N-L-PPJ",
-          hook: "Necessity · Limit · Parliamentary · Procedural · Judicial.",
-          recite: "Policy stays with the legislature. Laying is not always a validity condition. Delegatus non potest delegare."
+          name: "N-L-SUB-PPJ",
+          hook: "Necessity · Limit · Sub-delegation · Parliamentary · Procedural · Judicial.",
+          recite: "Policy stays with the legislature (Delhi Laws). The baton moves only if the Act says so (A.K. Roy / Sahni Silk). Laying is not always a validity condition. Recite WHY → WHAT → GATE → PPJ."
         },
         cases: [
-          { name: "In re Delhi Laws Act", citation: "1951 SCR 747", point: "Delegation yes; abdication no. Essential legislative function remains with the legislature." },
-          { name: "Hamdard Dawakhana v. Union of India", citation: "AIR 1960 SC 554", point: "Often taught as a case where delegation/standard failed — VERIFY the exact ground you attribute." }
+          { name: "In re Delhi Laws Act", citation: "1951 SCR 747 · AIR 1951 SC 332", point: "7-judge fountain. Delegation of ancillary power, yes; abdication of the essential legislative function, no. Legislature keeps policy + standard." },
+          { name: "Harishankar Bagla v. State of M.P.", citation: "AIR 1954 SC 465", point: "Essential Supplies clause (“necessary or expedient”) saved — policy was already in the Act / preamble. Wide words ≠ automatic excess." },
+          { name: "Rajnarain Singh v. Chairman, Patna Administration Committee", citation: "AIR 1954 SC 569", point: "Executive may extend an Act to an area (conditional / trigger). It may not modify essential features. Henry VIII read tightly." },
+          { name: "Hamdard Dawakhana v. Union of India", citation: "AIR 1960 SC 554", point: "“Or any other disease” — no intelligible standard. Excessive-delegation specimen (also a speech/trade overlay). VERIFY the exact head you attribute." },
+          { name: "Gwalior Rayon Silk Mfg. (Wvg.) Co. v. Asst. CST", citation: "AIR 1974 SC 1660", point: "Intelligible-principle language. If the court can read a policy/standard from the Act, the delegation lives." },
+          { name: "A.K. Roy v. State of Punjab", citation: "AIR 1986 SC 2160", point: "Sub-delegation. Written consent to prosecute under the food law had to come from the authorised mind. That officer could not pass the consent power to a Food Inspector." },
+          { name: "Sahni Silk Mills (P) Ltd. v. ESI Corpn.", citation: "(1994) 5 SCC 346", point: "Sub-delegation. Statute allowed the Corporation to authorise the DG or an officer. DG then authorised Regional Directors — one hop too many. Delegatus." },
+          { name: "Govindlal Chhaganlal Patel v. APMC", citation: "AIR 1976 SC 263", point: "Procedural control. “Shall be published” in the named Gujarati paper treated as mandatory on those facts — VERIFY before you generalise." },
+          { name: "State of T.N. v. P. Krishnamurthy", citation: "(2006) 4 SCC 517", point: "Modern heads for challenging subordinate legislation (parent, Constitution, mandatory procedure, mala fide, unreasonableness / Art. 14). VERIFY the numbered list." }
         ],
         pyqs: [
           {
@@ -237,19 +419,58 @@
             marks: "20",
             q: "What is delegated legislation? Discuss its constitutionality and the controls over it.",
             outline: [
-              "Definition + forms vs individual orders.",
-              "Necessity list.",
-              "Delhi Laws / excessive delegation.",
-              "Three controls with one illustration each.",
-              "Close: laying ≠ always validity; ultra vires is the court’s tool."
+              "Definition + forms vs individual orders (Art. 13 “law”).",
+              "Necessity list with one example each (time, tech, emergency, local).",
+              "Delhi Laws / intelligible principle / Hamdard as the failed-standard contrast.",
+              "Sub-delegation in a short paragraph (delegatus; A.K. Roy or Sahni Silk) — even if the question did not use the word.",
+              "Three controls with one illustration each. Close: laying ≠ always validity; necessity is not a blank cheque."
+            ]
+          },
+          {
+            year: "theme",
+            section: "C",
+            marks: "20",
+            q: "Explain sub-delegation of legislative power. When is it permissible?",
+            outline: [
+              "Maxim: delegatus non potest delegare. Why — abdication twice.",
+              "Conditions: parent authority (express / necessary implication); named mind; legislative vs administrative hop; residual control.",
+              "A.K. Roy 1986 — consent to prosecute cannot be passed down.",
+              "Sahni Silk 1994 — Corporation → DG → Regional Director, one hop too many.",
+              "Contrast a permitted administrative staffing example (inspection, forms). Close with the baton test."
+            ]
+          },
+          {
+            year: "theme",
+            section: "B",
+            marks: "10",
+            q: "Distinguish delegated legislation from conditional legislation. Illustrate.",
+            outline: [
+              "DL: delegate still writes norms inside a parent policy.",
+              "Conditional: legislature has done the law; executive finds a fact / pulls a trigger (date, area).",
+              "Rajnarain: extension yes, modification of essential features no.",
+              "Do not call every notification “conditional.” Tax rate-fixing inside a cap is usually DL, not a mere trigger."
+            ]
+          },
+          {
+            year: "theme",
+            section: "B",
+            marks: "10",
+            q: "What is excessive delegation? How do Indian courts test it?",
+            outline: [
+              "Abdication of essential legislative function — no policy, no standard.",
+              "Hamdard as the specimen; Bagla / Gwalior Rayon as the save.",
+              "Henry VIII / Rajnarain on modifying the parent.",
+              "Tax and penalty extra caution. Close: the court reads the whole Act, not one scary phrase in isolation."
             ]
           }
         ],
         check: [
-          "Can define DL and distinguish it from an individual order.",
-          "Can state the essential-legislative-function limit.",
-          "Can fill the three-control table.",
-          "Knows laying is not automatically a condition of validity."
+          "Can define DL and distinguish it from an individual order and from conditional legislation.",
+          "Can draw the chain: parent (policy + standard) → first delegate → optional sub-delegate → PPJ.",
+          "Can state the essential-legislative-function limit and name Delhi Laws + Hamdard.",
+          "Can recite delegatus non potest delegare and the four baton questions, with A.K. Roy or Sahni Silk.",
+          "Can fill the three-control table and knows laying is not automatically a condition of validity.",
+          "Can give one necessity example (EPA / MV Rules / epidemic / municipal bye-law) that is not a blank cheque."
         ]
       },
       {
