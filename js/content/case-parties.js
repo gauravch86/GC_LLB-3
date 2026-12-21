@@ -114,6 +114,22 @@
     "Waqf Act, 1995 (as amended)": "Not a lawsuit. This is a statute, article, or teaching restatement. Cite the text, not a party name.",
     "Widow’s lien teaching": "Not a lawsuit. This is a statute, article, or teaching restatement. Cite the text, not a party name.",
     "s. 55 illustration cases in Mulla": "Not a lawsuit. This is a statute, article, or teaching restatement. Cite the text, not a party name.",
+    "Bandhua Mukti Morcha v. Union of India": "Petitioner: Bandhua Mukti Morcha, an organisation working for the release of bonded labourers. Respondents: Union of India and others. A letter about Faridabad stone-quarry workers was treated as an Article 32 petition.",
+    "Common Cause v. Union of India (Lokpal appointment)": "Petitioner: Common Cause, a registered society. Respondent: Union of India. Writ Petition (Civil) No. 245 of 2014. The fight was whether Lokpal appointments could proceed when the Selection Committee had no recognised Leader of Opposition.",
+    "Dimes v. Grand Junction Canal": "Appellant: Dimes, a landowner. Respondents: the Proprietors of the Grand Junction Canal. The Lord Chancellor, Lord Cottenham, had affirmed orders in the company’s favour while holding shares in the company.",
+    "E.P. Royappa v. State of T.N.": "Petitioner: E.P. Royappa, an IAS officer of the Tamil Nadu cadre. Respondents: State of Tamil Nadu and the Chief Minister. He challenged his transfer from Chief Secretary, first to Deputy Chairman of the State Planning Commission and then to Officer on Special Duty.",
+    "First Administrative Reforms Commission (1966)": "Not a lawsuit. This is a statute, article, or teaching restatement. Cite the text, not a party name.",
+    "Hari Vishnu Kamath v. Syed Ahmad Ishaque": "Appellant: Hari Vishnu Kamath, a defeated candidate for the House of the People from Hoshangabad. Respondent: Syed Ahmad Ishaque, the returned candidate, and others. Wrongly marked ballot papers had been counted.",
+    "Hussainara Khatoon v. State of Bihar": "Petitioners: Hussainara Khatoon and other under-trial prisoners. Respondent: Home Secretary, State of Bihar. They sought habeas corpus for people held for years awaiting trial.",
+    "Indira Nehru Gandhi v. Raj Narain": "Appellant: Indira Nehru Gandhi. Respondent: Raj Narain. After the Allahabad High Court set aside her 1971 election, the 39th Amendment inserted Article 329A, including clause (4), which tried to validate that election.",
+    "Kanu Sanyal v. District Magistrate, Darjeeling": "Petitioner: Kanu Sanyal, an under-trial prisoner. Respondents: District Magistrate, Darjeeling, and others. He sought habeas corpus under Article 32. The Court directed that he need not be produced in person, then decided whether that production was essential.",
+    "M.C. Mehta v. Union of India": "Petitioner: M.C. Mehta. Respondents: Union of India and others. After oleum gas leaked from a Delhi plant in December 1985, the petition asked what liability a hazardous enterprise owes the community.",
+    "Olga Tellis v. Bombay Municipal Corporation": "Petitioners: Olga Tellis and other pavement and slum dwellers. Respondents: Bombay Municipal Corporation and others. They challenged eviction from pavements and public places.",
+    "Praga Tools Corporation v. C.A. Imanual": "Appellant: Praga Tools Corporation. Respondents: C.A. Imanual and other workmen. The workmen had sought mandamus against the company to stop a settlement with a union.",
+    "S.N. Mukherjee v. Union of India": "Petitioner: S.N. Mukherjee. Respondent: Union of India. A court-martial matter. The question that travelled was whether an administrative authority exercising judicial or quasi-judicial functions must record reasons.",
+    "Swadeshi Cotton Mills v. Union of India": "Appellant: Swadeshi Cotton Mills. Respondent: Union of India. The Central Government took over management of the mills under section 18AA of the Industries (Development and Regulation) Act, 1951, without a prior hearing.",
+    "University of Mysore v. C.D. Govinda Rao": "Appellants: University of Mysore and Anniah Gowda, appointed Research Reader in English. Respondents: C.D. Govinda Rao and another. Govinda Rao sought quo warranto, saying Gowda lacked the advertised qualification.",
+    "Vineet Narain v. Union of India": "Petitioners: Vineet Narain and others. Respondents: Union of India and another. After the Jain diaries were seized, they said CBI and revenue agencies had failed to investigate payments to politicians and bureaucrats.",
   };
   g.LLBCaseParties = P;
 })(window);

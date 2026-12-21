@@ -495,6 +495,19 @@ button.log-title:hover { color: var(--gold-2); }
 .pyq .meta { color: var(--gold); font-family: var(--mono); font-size: 0.75rem; margin-bottom: 4px; }
 .pyq h4 { margin: 0 0 8px; font-size: 1rem; }
 
+.hall-answer {
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 14px 16px 8px;
+  margin-bottom: 14px;
+  background: var(--elev);
+}
+.hall-answer .meta { color: var(--gold); font-family: var(--mono); font-size: 0.75rem; margin-bottom: 4px; }
+.hall-answer h4 { margin: 0 0 10px; font-size: 1.02rem; }
+.hall-points { margin: 8px 0 10px; padding-left: 18px; }
+.hall-points li { margin: 0 0 8px; }
+.hall-close { margin: 0 0 8px; color: var(--muted); }
+
 .check-list { display: grid; gap: 6px; padding-left: 0; list-style: none; }
 .check-list li::before { content: "▸ "; color: var(--gold); }
 
