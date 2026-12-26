@@ -103,6 +103,7 @@
       const el = document.getElementById("topic-logbook");
       return !!(el && el.getAttribute("data-jump") === (parseHash().id || "all"));
     }
+    if (page === "phone") return false;
     const paper = papers[page];
     if (!paper) return false;
     const first = sortedTopics(paper)[0];
@@ -175,6 +176,7 @@
   function navTabs() {
     const tabs = [
       { id: "overview", label: "Overview", small: "Dashboard" },
+      { id: "phone", label: "Phone cards", small: "Revise" },
       { id: "k3001", label: "Muslim Law", small: "K-3001" },
       { id: "k3002", label: "PIL", small: "K-3002" },
       { id: "k3003", label: "Admin Law", small: "K-3003" },
@@ -199,7 +201,7 @@
     filterRow.innerHTML = "";
     if (!paper) {
       sidebarTitle.textContent =
-        page === "resources" ? "Shelf" : page === "strategy" ? "Plan" : page === "logbook" ? "Logbook" : "Navigate";
+        page === "resources" ? "Shelf" : page === "strategy" ? "Plan" : page === "logbook" ? "Logbook" : page === "phone" ? "Phone" : "Navigate";
       const extras =
         page === "resources"
           ? [
@@ -318,7 +320,14 @@
         <p><a href="https://www.youtube.com/results?search_query=${encodeURIComponent(y.search)}" target="_blank" rel="noopener">Open YouTube search</a></p></div>`
       )
       .join("");
-    const checks = (topic.check || []).map((c) => `<li>${c}</li>`).join("");
+    const checks = (topic.check || [])
+      .map((c, i) => {
+        const answers = (window.LLBSealAnswers && window.LLBSealAnswers[topic.id]) || [];
+        const answer = answers[i] || "";
+        if (!answer) return `<li>${c}</li>`;
+        return `<li class="check-row"><details class="check-expand"><summary><span class="check-q">${c}</span><span class="check-action"><span class="check-open-label">Show the full-mark answer</span><span class="check-close-label">Hide the answer</span></span></summary><div class="check-body">${answer}</div></details></li>`;
+      })
+      .join("");
     const shelf = paper.shelf
       ? `<aside class="note shelf-banner"><h3>Primary textbook</h3><p>${paper.shelf.primary}${topic.readAs ? ` · <em>${topic.readAs}</em>` : ""}. Site prose is original — use the book for full case extracts, then Unique only as a question drill.</p></aside>`
       : "";
@@ -364,7 +373,9 @@
       ${hall}`
           : ""
       }
+      ${window.LLBAssess ? window.LLBAssess.panelHtml(topic.id) : ""}
       <h2 class="section-title">Seal checklist</h2>
+      <p class="note">Do not seal this topic until you can write every point below. Open a point to read the full answer: the same content, length, and coverage you should write in the hall. ${checks.includes("check-expand") ? `<button type="button" class="text-link" data-check-expand-all>Open all answers</button>` : ""}</p>
       <ul class="check-list">${checks}</ul>
       <h2 class="section-title">Watch next</h2>
       <div class="yt-row">${yt}</div>
@@ -394,6 +405,7 @@
       <p class="kicker">Bhawana Chaudahry · HLM College, Ghaziabad</p>
       <h2>Five Sem-3 papers, one study bench</h2>
       <p class="lede">CCS University Meerut LL.B. 3-year <strong>Semester 3</strong>. Target window: December 2026. Original exam-ready explainers for all five papers. <strong>K-3005 practical Project File</strong> is a separate print pack — this tab is theory/accountability doctrine only. Track new content in <button type="button" class="text-link" data-nav="logbook">Logbook</button>.</p>
+      <p><button type="button" class="phone-primary" data-nav="phone">Open phone cards and topic tests</button></p>
       <div class="stat-row">
         <div class="stat"><b>${days}</b>days to Dec 2026 window</div>
         <div class="stat"><b>${n}/${t}</b>topics sealed</div>
@@ -508,6 +520,7 @@
 
   function pageHtml(page, id) {
     if (page === "overview") return overviewHtml();
+    if (page === "phone") return window.LLBPhone ? window.LLBPhone.render(id) : `<section class="panel"><p>Phone cards failed to load.</p></section>`;
     if (page === "strategy") return extra.strategy(id);
     if (page === "resources") return extra.resources(id);
     if (page === "logbook") return logbookHtml(id);
@@ -560,6 +573,7 @@
     navTabs();
     renderSidebar();
     const { page, id } = parseHash();
+    document.body.classList.toggle("phone-mode", page === "phone");
     main.innerHTML = pageHtml(page, id);
     updateProgressChip();
     if (page === "overview") paintHeatChart();
@@ -587,6 +601,7 @@
           window.LLB && window.LLB.adminAnswers && window.LLB.adminAnswers[t.id]
             ? window.LLB.adminAnswers[t.id].map((a) => [a.q, (a.points || []).join(" "), a.close].join(" ")).join(" ")
             : "",
+          window.LLBSealAnswers && window.LLBSealAnswers[t.id] ? window.LLBSealAnswers[t.id].join(" ") : "",
           window.LLBTimeline ? window.LLBTimeline.searchBlob(t.id) : ""
         ]
           .join(" ")
@@ -614,6 +629,8 @@
   }
 
   document.addEventListener("click", (e) => {
+    if (window.LLBPhone && window.LLBPhone.onClick(e)) return;
+    if (window.LLBAssess && window.LLBAssess.onClick(e)) return;
     const nav = e.target.closest("[data-nav]");
     if (nav && !e.target.closest("[data-seal]")) {
       go(nav.getAttribute("data-nav"), nav.getAttribute("data-topic") || "");
@@ -635,6 +652,15 @@
     if (e.target.id === "themeBtn") {
       const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
       setTheme(next);
+    }
+    const expandChecks = e.target.closest("[data-check-expand-all]");
+    if (expandChecks) {
+      const card = expandChecks.closest(".topic") || document;
+      const boxes = [...card.querySelectorAll(".check-expand")];
+      const open = boxes.some((box) => !box.open);
+      boxes.forEach((box) => { box.open = open; });
+      expandChecks.textContent = open ? "Hide all answers" : "Open all answers";
+      return;
     }
     if (e.target.id === "topicsFab") sidebar.classList.toggle("open");
     if (e.target === searchOverlay) searchOverlay.hidden = true;
